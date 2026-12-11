@@ -1,0 +1,10 @@
+2026-12-04 15:54:53 | INFO    | run_sourcing | Log file: logs\sourcing_ai_engineer_20261204_155453.log
+2026-12-04 15:54:54 | INFO    | linkedin_scraper.core.browser | Browser launched (engine=chromium, headless=False)
+2026-12-04 15:54:54 | INFO    | linkedin_scraper.core.browser | Browser context and page created
+2026-12-04 15:54:55 | INFO    | linkedin_scraper.core.browser | Session loaded from linkedin_session.json
+2026-12-04 15:54:58 | WARNING | run_sourcing | Saved session linkedin_session.json is expired or logged out; attempting re-authentication...
+2026-12-04 15:55:48 | WARNING | run_sourcing | Credential login requires attention: Login did not navigate away from /login. Check credentials or verify in browser.
+2026-12-04 15:55:48 | INFO    | run_sourcing | Waiting for manual LinkedIn login in browser window (timeout=300s)...
+2026-12-04 15:55:48 | INFO    | linkedin_scraper.core.auth | ⏳ Please complete the login process manually in the browser. Waiting up to 5 minutes...
+2026-12-04 15:55:50 | INFO    | linkedin_scraper.core.browser | Browser closed
+2026-12-04 15:55:50 | ERROR   | run_sourcing | Authentication error: Manual login timeout. Please try again and complete login faster.

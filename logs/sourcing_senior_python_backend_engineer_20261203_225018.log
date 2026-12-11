@@ -1,0 +1,86 @@
+2026-12-03 22:50:18 | INFO    | run_sourcing | Log file: logs\sourcing_senior_python_backend_engineer_20261203_225018.log
+2026-12-03 22:50:19 | INFO    | linkedin_scraper.core.browser | Browser launched (engine=chromium, headless=False)
+2026-12-03 22:50:19 | INFO    | linkedin_scraper.core.browser | Browser context and page created
+2026-12-03 22:50:20 | INFO    | linkedin_scraper.core.browser | Session loaded from linkedin_session.json
+2026-12-03 22:50:20 | INFO    | candidate_sourcing.people_search | Searching LinkedIn people: query='Senior Python Backend Engineer Python PostgreSQL Bengaluru' page=2
+2026-12-03 22:50:20 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/search/results/people/?keywords=Senior+Python+Backend+Engineer+Python+PostgreSQL+Bengaluru&origin=SWITCH_SEARCH_VERTICAL&page=2
+2026-12-03 22:50:26 | INFO    | candidate_sourcing.people_search | Search page 2 for 'Senior Python Backend Engineer Python PostgreSQL Bengaluru': 10 extracted, +10 unseen, 0 skipped/seen (total 10/15)
+2026-12-03 22:50:29 | INFO    | candidate_sourcing.people_search | Searching LinkedIn people: query='Senior Python Backend Engineer Python PostgreSQL Bengaluru' page=3
+2026-12-03 22:50:29 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/search/results/people/?keywords=Senior+Python+Backend+Engineer+Python+PostgreSQL+Bengaluru&origin=SWITCH_SEARCH_VERTICAL&page=3
+2026-12-03 22:50:33 | INFO    | candidate_sourcing.people_search | Search page 3 for 'Senior Python Backend Engineer Python PostgreSQL Bengaluru': 10 extracted, +5 unseen, 5 skipped/seen (total 15/15)
+2026-12-03 22:50:33 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/krishna-n-mehta
+2026-12-03 22:50:43 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/krishna-n-mehta/details/experience
+2026-12-03 22:50:48 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/krishna-n-mehta/details/education
+2026-12-03 22:50:53 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/krishna-n-mehta/details/skills/
+2026-12-03 22:50:56 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/krishna-n-mehta: name='Krishna N.' experiences=10 educations=2 skills=0
+2026-12-03 22:51:02 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/leena-680a29193
+2026-12-03 22:51:09 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/leena-680a29193/details/experience
+2026-12-03 22:51:13 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/leena-680a29193/details/education
+2026-12-03 22:51:18 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/leena-680a29193/details/skills/
+2026-12-03 22:51:22 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/leena-680a29193: name='Leena .' experiences=7 educations=3 skills=0
+2026-12-03 22:51:28 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/akhil-17ucc009
+2026-12-03 22:51:35 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/akhil-17ucc009/details/experience
+2026-12-03 22:51:40 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/akhil-17ucc009/details/education
+2026-12-03 22:51:45 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/akhil-17ucc009/details/skills/
+2026-12-03 22:51:49 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/akhil-17ucc009: name='Akhil Sharma' experiences=10 educations=1 skills=0
+2026-12-03 22:51:52 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/soyam-darshan
+2026-12-03 22:51:59 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/soyam-darshan/details/experience
+2026-12-03 22:52:02 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/soyam-darshan/details/education
+2026-12-03 22:52:09 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/soyam-darshan/details/skills/
+2026-12-03 22:52:12 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/soyam-darshan: name='Soyam Darshan Pattanaik' experiences=5 educations=1 skills=0
+2026-12-03 22:52:18 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/wridhimoy
+2026-12-03 22:52:25 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/wridhimoy/details/experience
+2026-12-03 22:52:29 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/wridhimoy/details/education
+2026-12-03 22:52:34 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/wridhimoy/details/skills/
+2026-12-03 22:52:37 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/wridhimoy: name='Wridhimoy Bose' experiences=7 educations=1 skills=0
+2026-12-03 22:52:42 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pranav-hole
+2026-12-03 22:52:49 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pranav-hole/details/experience
+2026-12-03 22:52:55 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pranav-hole/details/education
+2026-12-03 22:53:00 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pranav-hole/details/skills/
+2026-12-03 22:53:05 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/pranav-hole: name='Pranav Hole' experiences=5 educations=2 skills=0
+2026-12-03 22:53:10 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/avijit9saxena
+2026-12-03 22:53:16 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/avijit9saxena/details/experience
+2026-12-03 22:53:21 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/avijit9saxena/details/education
+2026-12-03 22:53:27 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/avijit9saxena/details/skills/
+2026-12-03 22:53:31 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/avijit9saxena: name='Avijit Saxena' experiences=4 educations=0 skills=0
+2026-12-03 22:53:36 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ayush-chouksey-6692a91a2
+2026-12-03 22:53:45 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ayush-chouksey-6692a91a2/details/experience
+2026-12-03 22:53:50 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ayush-chouksey-6692a91a2/details/education
+2026-12-03 22:53:57 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ayush-chouksey-6692a91a2/details/skills/
+2026-12-03 22:54:03 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/ayush-chouksey-6692a91a2: name='Ayush Chouksey' experiences=6 educations=1 skills=0
+2026-12-03 22:54:07 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/amrit-anand-741290167
+2026-12-03 22:54:15 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/amrit-anand-741290167/details/experience
+2026-12-03 22:54:21 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/amrit-anand-741290167/details/education
+2026-12-03 22:54:27 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/amrit-anand-741290167/details/skills/
+2026-12-03 22:54:32 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/amrit-anand-741290167: name='Amrit Anand' experiences=7 educations=0 skills=0
+2026-12-03 22:54:36 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/robin-r-raju
+2026-12-03 22:54:47 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/robin-r-raju/details/experience
+2026-12-03 22:54:52 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/robin-r-raju/details/education
+2026-12-03 22:54:59 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/robin-r-raju/details/skills/
+2026-12-03 22:55:02 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/robin-r-raju: name='Robin R' experiences=5 educations=1 skills=0
+2026-12-03 22:55:08 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ashutoshnith
+2026-12-03 22:55:16 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ashutoshnith/details/experience
+2026-12-03 22:55:22 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ashutoshnith/details/education
+2026-12-03 22:55:27 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ashutoshnith/details/skills/
+2026-12-03 22:55:31 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/ashutoshnith: name='Ashutosh Kumar Gupta' experiences=6 educations=2 skills=0
+2026-12-03 22:55:34 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rahil-kabani
+2026-12-03 22:55:47 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rahil-kabani/details/experience
+2026-12-03 22:55:53 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rahil-kabani/details/education
+2026-12-03 22:55:59 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rahil-kabani/details/skills/
+2026-12-03 22:56:03 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/rahil-kabani: name='Rahil Kabani' experiences=9 educations=1 skills=0
+2026-12-03 22:56:07 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/bikrant-kumar
+2026-12-03 22:56:17 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/bikrant-kumar/details/experience
+2026-12-03 22:56:22 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/bikrant-kumar/details/education
+2026-12-03 22:56:28 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/bikrant-kumar/details/skills/
+2026-12-03 22:56:32 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/bikrant-kumar: name='Bikrant Kumar' experiences=6 educations=1 skills=0
+2026-12-03 22:56:35 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/thekshitijk
+2026-12-03 22:56:44 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/thekshitijk/details/experience
+2026-12-03 22:56:48 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/thekshitijk/details/education
+2026-12-03 22:56:55 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/thekshitijk/details/skills/
+2026-12-03 22:56:59 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/thekshitijk: name='Kshitij Kumar' experiences=7 educations=1 skills=0
+2026-12-03 22:57:03 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/piyushh-bhutoria
+2026-12-03 22:57:15 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/piyushh-bhutoria/details/experience
+2026-12-03 22:57:21 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/piyushh-bhutoria/details/education
+2026-12-03 22:57:27 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/piyushh-bhutoria/details/skills/
+2026-12-03 22:57:31 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/piyushh-bhutoria: name='Piyushh Bhutoria' experiences=13 educations=1 skills=0
+2026-12-03 22:57:32 | INFO    | linkedin_scraper.core.browser | Browser closed

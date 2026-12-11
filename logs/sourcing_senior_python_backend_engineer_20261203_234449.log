@@ -1,0 +1,23 @@
+2026-12-03 23:44:49 | INFO    | run_sourcing | Log file: logs\sourcing_senior_python_backend_engineer_20261203_234449.log
+2026-12-03 23:44:50 | INFO    | linkedin_scraper.core.browser | Browser launched (engine=chromium, headless=False)
+2026-12-03 23:44:51 | INFO    | linkedin_scraper.core.browser | Browser context and page created
+2026-12-03 23:44:51 | INFO    | linkedin_scraper.core.browser | Session loaded from linkedin_session.json
+2026-12-03 23:44:51 | INFO    | candidate_sourcing.people_search | Searching LinkedIn people: query='Senior Python Backend Engineer Python PostgreSQL Bengaluru' page=4
+2026-12-03 23:44:51 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/search/results/people/?keywords=Senior+Python+Backend+Engineer+Python+PostgreSQL+Bengaluru&origin=SWITCH_SEARCH_VERTICAL&page=4
+2026-12-03 23:44:57 | INFO    | candidate_sourcing.people_search | Search page 4 for 'Senior Python Backend Engineer Python PostgreSQL Bengaluru': 10 extracted, +3 unseen, 7 skipped/seen (total 3/3)
+2026-12-03 23:44:57 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ashutosh-amrutkar-0b15b5169
+2026-12-03 23:45:12 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ashutosh-amrutkar-0b15b5169/details/experience
+2026-12-03 23:45:15 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ashutosh-amrutkar-0b15b5169/details/education
+2026-12-03 23:45:20 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/ashutosh-amrutkar-0b15b5169/details/skills/
+2026-12-03 23:45:23 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/ashutosh-amrutkar-0b15b5169: name='Ashutosh Amrutkar' experiences=5 educations=3 skills=0 email=False phone=False
+2026-12-03 23:45:27 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/satyajitsjs
+2026-12-03 23:45:37 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/satyajitsjs/details/experience
+2026-12-03 23:45:41 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/satyajitsjs/details/education
+2026-12-03 23:45:46 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/satyajitsjs/details/skills/
+2026-12-03 23:45:49 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/satyajitsjs: name='Satyajit Sahoo' experiences=2 educations=1 skills=0 email=False phone=False
+2026-12-03 23:45:55 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/satbir-singh-ghai
+2026-12-03 23:46:05 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/satbir-singh-ghai/details/experience
+2026-12-03 23:46:09 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/satbir-singh-ghai/details/education
+2026-12-03 23:46:14 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/satbir-singh-ghai/details/skills/
+2026-12-03 23:46:18 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/satbir-singh-ghai: name='Satbir Singh' experiences=8 educations=1 skills=0 email=True phone=False
+2026-12-03 23:46:19 | INFO    | linkedin_scraper.core.browser | Browser closed

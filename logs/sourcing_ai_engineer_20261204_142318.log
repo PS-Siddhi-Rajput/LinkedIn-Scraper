@@ -1,0 +1,7 @@
+2026-12-04 14:23:18 | INFO    | run_sourcing | Log file: logs\sourcing_ai_engineer_20261204_142318.log
+2026-12-04 14:23:19 | INFO    | linkedin_scraper.core.browser | Browser launched (engine=chromium, headless=False)
+2026-12-04 14:23:19 | INFO    | linkedin_scraper.core.browser | Browser context and page created
+2026-12-04 14:23:21 | INFO    | linkedin_scraper.core.browser | Session loaded from linkedin_session.json
+2026-12-04 14:23:21 | INFO    | candidate_sourcing.people_search | Searching LinkedIn people: query='AI Engineer Python SQL Vadodara' page=1
+2026-12-04 14:23:21 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/search/results/people/?keywords=AI+Engineer+Python+SQL+Vadodara&origin=SWITCH_SEARCH_VERTICAL&page=1
+2026-12-04 14:23:29 | INFO    | linkedin_scraper.core.browser | Browser closed

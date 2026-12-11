@@ -1,0 +1,53 @@
+2026-12-08 11:22:04 | INFO    | run_sourcing | Log file: logs\sourcing_senior_python_backend_engineer_20261208_112204.log
+2026-12-08 11:22:05 | INFO    | linkedin_scraper.core.browser | Browser launched (engine=chromium, headless=False)
+2026-12-08 11:22:06 | INFO    | linkedin_scraper.core.browser | Browser context and page created
+2026-12-08 11:22:07 | INFO    | linkedin_scraper.core.browser | Session loaded from linkedin_session.json
+2026-12-08 11:22:09 | WARNING | run_sourcing | Saved session linkedin_session.json is expired or logged out; attempting re-authentication...
+2026-12-08 11:22:16 | INFO    | linkedin_scraper.core.browser | Browser closed
+2026-12-08 11:22:16 | ERROR   | run_sourcing | Unexpected error during live run: Page.wait_for_url: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation until "load"
+============================================================
+Traceback (most recent call last):
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\run_sourcing.py", line 594, in _run_live
+    authenticated = await _ensure_authenticated(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\run_sourcing.py", line 511, in _ensure_authenticated
+    await _login_with_credentials_resilient(browser.page, email=email, password=password)
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\run_sourcing.py", line 314, in _login_with_credentials_resilient
+    await page.wait_for_url(
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\async_api\_generated.py", line 21358, in wait_for_url
+    await self._impl_obj.wait_for_url(
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\page.py", line 713, in wait_for_url
+    return await self._main_frame.wait_for_url(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\frame.py", line 356, in wait_for_url
+    await self.wait_for_navigation(url=url, wait_until=wait_until, timeout=timeout)
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 387, in finish
+    raise e from None
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\frame.py", line 285, in rest
+    navigated_event: "channels.FrameNavigatedEvent" = await wait
+                                                      ^^^^^^^^^^
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\waiter.py", line 201, in wait_for_promise
+    raise rewrite_error_message(
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\waiter.py", line 184, in wait_for_promise
+    result = await race([promise, *self._failures])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\utils\tasks.py", line 131, in race
+    return winner.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\waiter.py", line 253, in run
+    matched = predicate(event_arg)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SiddhiRajput\Downloads\Projects\LinkedIn_Scraper\.venv\Lib\site-packages\playwright\_impl\waiter.py", line 146, in throw
+    raise error() if callable(error) else error
+playwright._impl._errors.TargetClosedError: Page.wait_for_url: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation until "load"
+============================================================

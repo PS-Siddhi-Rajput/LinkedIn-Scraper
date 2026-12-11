@@ -1,0 +1,14 @@
+Role: AI Engineer
+Location: Vadodara
+
+We are looking for an AI Engineer with more than 1 year of experience building and deploying generative AI and machine learning applications.
+
+Requirements:
+- Strong proficiency in Python and FastAPI
+- Hands-on experience with LLM workflows, RAG pipelines, and NLP
+- Solid foundation in Machine Learning and PyTorch
+- Experience working with SQL, PostgreSQL, and Docker
+
+Nice to have:
+- Familiarity with AWS or GCP
+- Exposure to Kubernetes and TensorFlow

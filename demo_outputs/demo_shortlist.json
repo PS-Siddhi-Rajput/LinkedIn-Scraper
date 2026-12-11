@@ -1,0 +1,239 @@
+{
+  "job_requirements": {
+    "role": "Senior Python Backend Engineer",
+    "raw_jd": "Role: AI Engineer\nLocation: Vadodara\n\nWe are looking for an AI Engineer with more than 1 year of experience building and deploying generative AI and machine learning applications.\n\nRequirements:\n- Strong proficiency in Python and FastAPI\n- Hands-on experience with LLM workflows, RAG pipelines, and NLP\n- Solid foundation in Machine Learning and PyTorch\n- Experience working with SQL, PostgreSQL, and Docker\n\nNice to have:\n- Familiarity with AWS or GCP\n- Exposure to Kubernetes and TensorFlow",
+    "location": "Bengaluru",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "FastAPI",
+      "Docker",
+      "Machine Learning",
+      "NLP",
+      "LLM",
+      "RAG",
+      "PyTorch"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "TensorFlow"
+    ],
+    "title_keywords": [
+      "senior",
+      "python",
+      "backend",
+      "engineer"
+    ],
+    "min_years_experience": 1.0,
+    "search_queries": [
+      "Senior Python Backend Engineer Python SQL Bengaluru",
+      "Senior Python Backend Engineer Bengaluru",
+      "Python Backend Engineer Python SQL Bengaluru",
+      "Senior Python Backend Engineer PostgreSQL Bengaluru"
+    ]
+  },
+  "total_candidates": 3,
+  "candidates": [
+    {
+      "rank": 1,
+      "profile": {
+        "linkedin_url": "https://example.com/candidate/alex",
+        "name": "Alex Morgan",
+        "headline": "Senior Python Backend Engineer",
+        "location": "Bengaluru, India",
+        "about": "Experienced backend engineer building scalable APIs.",
+        "email": null,
+        "phone": null,
+        "open_to_work": false,
+        "skills": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker",
+          "AWS",
+          "Redis",
+          "Kubernetes",
+          "Terraform",
+          "Playwright"
+        ],
+        "contacts": [],
+        "experiences": [
+          {
+            "position_title": "Senior Python Backend Engineer",
+            "institution_name": "DemoTech",
+            "linkedin_url": null,
+            "from_date": null,
+            "to_date": null,
+            "duration": "5 yrs",
+            "location": null,
+            "description": null
+          }
+        ],
+        "educations": []
+      },
+      "score": {
+        "total_score": 71.5,
+        "title_score": 25.0,
+        "required_skills_score": 14.0,
+        "preferred_skills_score": 7.5,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [
+          "Kubernetes",
+          "AWS"
+        ],
+        "estimated_years_experience": 5.0,
+        "reasons": [
+          "Required skills: 4/10 (Python, PostgreSQL, FastAPI, Docker)",
+          "Missing required: SQL, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Preferred skills matched: Kubernetes, AWS",
+          "Experience: ~5.0 yrs (target: 1.0+ yrs)",
+          "Location (Bengaluru, India) matches target 'Bengaluru'"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "profile": {
+        "linkedin_url": "https://example.com/candidate/sam",
+        "name": "Sam Taylor",
+        "headline": "Python Backend Developer",
+        "location": "Bangalore, India",
+        "about": null,
+        "email": null,
+        "phone": null,
+        "open_to_work": false,
+        "skills": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "REST API",
+          "Docker"
+        ],
+        "contacts": [],
+        "experiences": [
+          {
+            "position_title": "Python Backend Developer",
+            "institution_name": "SampleSoft",
+            "linkedin_url": null,
+            "from_date": null,
+            "to_date": null,
+            "duration": "3 yrs",
+            "location": null,
+            "description": null
+          }
+        ],
+        "educations": []
+      },
+      "score": {
+        "total_score": 48.0,
+        "title_score": 12.5,
+        "required_skills_score": 10.5,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "Docker"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "FastAPI",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 3.0,
+        "reasons": [
+          "Required skills: 3/10 (Python, PostgreSQL, Docker)",
+          "Missing required: SQL, FastAPI, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~3.0 yrs (target: 1.0+ yrs)",
+          "Location (Bangalore, India) matches target 'Bengaluru'"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "profile": {
+        "linkedin_url": "https://example.com/candidate/jordan",
+        "name": "Jordan Lee",
+        "headline": "Frontend Developer",
+        "location": "Delhi, India",
+        "about": null,
+        "email": null,
+        "phone": null,
+        "open_to_work": false,
+        "skills": [
+          "React",
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
+        "contacts": [],
+        "experiences": [
+          {
+            "position_title": "Frontend Developer",
+            "institution_name": "WebDemo",
+            "linkedin_url": null,
+            "from_date": null,
+            "to_date": null,
+            "duration": "2 yrs",
+            "location": null,
+            "description": null
+          }
+        ],
+        "educations": []
+      },
+      "score": {
+        "total_score": 15.0,
+        "title_score": 0.0,
+        "required_skills_score": 0.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 0.0,
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 2.0,
+        "reasons": [
+          "Required skills: 0/10",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~2.0 yrs (target: 1.0+ yrs)",
+          "Location (Delhi, India) differs target 'Bengaluru'"
+        ]
+      }
+    }
+  ]
+}

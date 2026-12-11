@@ -1,0 +1,114 @@
+2026-12-04 16:41:20 | INFO    | run_sourcing | Log file: logs\sourcing_ai_engineer_20261204_164120.log
+2026-12-04 16:41:21 | INFO    | linkedin_scraper.core.browser | Browser launched (engine=chromium, headless=False)
+2026-12-04 16:41:22 | INFO    | linkedin_scraper.core.browser | Browser context and page created
+2026-12-04 16:41:23 | INFO    | linkedin_scraper.core.browser | Session loaded from linkedin_session.json
+2026-12-04 16:41:26 | WARNING | run_sourcing | Saved session linkedin_session.json is expired or logged out; attempting re-authentication...
+2026-12-04 16:41:42 | INFO    | linkedin_scraper.core.browser | Session saved to linkedin_session.json
+2026-12-04 16:41:42 | INFO    | run_sourcing | Authenticated with credentials and saved session to linkedin_session.json
+2026-12-04 16:41:42 | INFO    | candidate_sourcing.people_search | Searching LinkedIn people: query='AI Engineer Python SQL Vadodara' page=1
+2026-12-04 16:41:42 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/search/results/people/?keywords=AI+Engineer+Python+SQL+Vadodara&origin=SWITCH_SEARCH_VERTICAL&page=1
+2026-12-04 16:41:47 | INFO    | candidate_sourcing.people_search | Search page 1 for 'AI Engineer Python SQL Vadodara': 10 extracted, +10 unseen, 0 skipped/seen (total 10/20)
+2026-12-04 16:41:51 | INFO    | candidate_sourcing.people_search | Searching LinkedIn people: query='AI Engineer Python SQL Vadodara' page=2
+2026-12-04 16:41:51 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/search/results/people/?keywords=AI+Engineer+Python+SQL+Vadodara&origin=SWITCH_SEARCH_VERTICAL&page=2
+2026-12-04 16:41:54 | INFO    | candidate_sourcing.people_search | Search page 2 for 'AI Engineer Python SQL Vadodara': 10 extracted, +10 unseen, 0 skipped/seen (total 20/20)
+2026-12-04 16:41:54 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/jhanvi-modani-848419307
+2026-12-04 16:42:09 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/jhanvi-modani-848419307/details/experience
+2026-12-04 16:42:13 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/jhanvi-modani-848419307/details/education
+2026-12-04 16:42:18 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/jhanvi-modani-848419307/details/skills/
+2026-12-04 16:42:22 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/jhanvi-modani-848419307: name='Jhanvi Modani' experiences=0 educations=1 skills=0 email=False phone=False
+2026-12-04 16:42:28 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/riya-marathe8
+2026-12-04 16:42:39 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/riya-marathe8/details/experience
+2026-12-04 16:42:43 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/riya-marathe8/details/education
+2026-12-04 16:42:48 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/riya-marathe8/details/skills/
+2026-12-04 16:42:52 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/riya-marathe8: name='Riya Marathe' experiences=3 educations=2 skills=0 email=False phone=False
+2026-12-04 16:42:58 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/mumu-saha-89ba48146
+2026-12-04 16:43:11 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/mumu-saha-89ba48146/details/experience
+2026-12-04 16:43:15 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/mumu-saha-89ba48146/details/education
+2026-12-04 16:43:20 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/mumu-saha-89ba48146/details/skills/
+2026-12-04 16:43:24 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/mumu-saha-89ba48146: name='Mumu Saha' experiences=5 educations=2 skills=0 email=False phone=False
+2026-12-04 16:43:29 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rathqd
+2026-12-04 16:43:37 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rathqd/details/experience
+2026-12-04 16:43:41 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rathqd/details/education
+2026-12-04 16:43:45 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rathqd/details/skills/
+2026-12-04 16:43:48 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/rathqd: name='Dharmraj Rathod' experiences=4 educations=2 skills=0 email=False phone=False
+2026-12-04 16:43:54 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/darshit-patel-b5988833a
+2026-12-04 16:44:06 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/darshit-patel-b5988833a/details/experience
+2026-12-04 16:44:10 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/darshit-patel-b5988833a/details/education
+2026-12-04 16:44:14 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/darshit-patel-b5988833a/details/skills/
+2026-12-04 16:44:18 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/darshit-patel-b5988833a: name='Darshit Patel' experiences=3 educations=4 skills=0 email=False phone=False
+2026-12-04 16:44:23 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/dhruv-motaval
+2026-12-04 16:44:37 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/dhruv-motaval/details/experience
+2026-12-04 16:44:42 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/dhruv-motaval/details/education
+2026-12-04 16:44:48 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/dhruv-motaval/details/skills/
+2026-12-04 16:44:51 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/dhruv-motaval: name='Dhruv Motaval' experiences=1 educations=1 skills=0 email=False phone=False
+2026-12-04 16:44:56 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/yaswanth-chowdary-duggina
+2026-12-04 16:45:09 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/yaswanth-chowdary-duggina/details/experience
+2026-12-04 16:45:13 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/yaswanth-chowdary-duggina/details/education
+2026-12-04 16:45:19 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/yaswanth-chowdary-duggina/details/skills/
+2026-12-04 16:45:22 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/yaswanth-chowdary-duggina: name='Yaswanth Chowdary Duggina' experiences=1 educations=1 skills=0 email=False phone=True
+2026-12-04 16:45:28 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/devashish-jore-82b0a2214
+2026-12-04 16:45:37 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/devashish-jore-82b0a2214/details/experience
+2026-12-04 16:45:42 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/devashish-jore-82b0a2214/details/education
+2026-12-04 16:45:52 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/devashish-jore-82b0a2214/details/skills/
+2026-12-04 16:45:56 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/devashish-jore-82b0a2214: name='Devashish Jore' experiences=2 educations=1 skills=0 email=False phone=False
+2026-12-04 16:46:00 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/chirag-parikh-823368121
+2026-12-04 16:46:13 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/chirag-parikh-823368121/details/experience
+2026-12-04 16:46:17 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/chirag-parikh-823368121/details/education
+2026-12-04 16:46:22 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/chirag-parikh-823368121/details/skills/
+2026-12-04 16:46:25 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/chirag-parikh-823368121: name='Chirag Parikh' experiences=3 educations=2 skills=0 email=False phone=False
+2026-12-04 16:46:32 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/fiza-pathan-97847b301
+2026-12-04 16:46:43 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/fiza-pathan-97847b301/details/experience
+2026-12-04 16:46:47 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/fiza-pathan-97847b301/details/education
+2026-12-04 16:46:52 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/fiza-pathan-97847b301/details/skills/
+2026-12-04 16:46:58 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/fiza-pathan-97847b301: name='Fiza Pathan' experiences=3 educations=2 skills=0 email=False phone=False
+2026-12-04 16:47:01 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/kirti-gautam-dev
+2026-12-04 16:47:11 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/kirti-gautam-dev/details/experience
+2026-12-04 16:47:15 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/kirti-gautam-dev/details/education
+2026-12-04 16:47:20 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/kirti-gautam-dev/details/skills/
+2026-12-04 16:47:24 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/kirti-gautam-dev: name='Kirti Gautam' experiences=2 educations=4 skills=0 email=False phone=False
+2026-12-04 16:47:29 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pavan-naren
+2026-12-04 16:47:38 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pavan-naren/details/experience
+2026-12-04 16:47:41 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pavan-naren/details/education
+2026-12-04 16:47:47 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pavan-naren/details/skills/
+2026-12-04 16:47:51 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/pavan-naren: name='Pavan Naren' experiences=0 educations=2 skills=0 email=False phone=False
+2026-12-04 16:47:55 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pranjal0910
+2026-12-04 16:48:07 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pranjal0910/details/experience
+2026-12-04 16:48:11 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pranjal0910/details/education
+2026-12-04 16:48:16 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/pranjal0910/details/skills/
+2026-12-04 16:48:20 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/pranjal0910: name='Pranjal Mishra' experiences=2 educations=1 skills=0 email=False phone=False
+2026-12-04 16:48:25 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rohit-pal-00b73026a
+2026-12-04 16:48:36 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rohit-pal-00b73026a/details/experience
+2026-12-04 16:48:40 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rohit-pal-00b73026a/details/education
+2026-12-04 16:48:47 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/rohit-pal-00b73026a/details/skills/
+2026-12-04 16:48:51 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/rohit-pal-00b73026a: name='Rohit pal' experiences=2 educations=3 skills=0 email=True phone=False
+2026-12-04 16:48:57 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/praful-tripathi-1a4a07383
+2026-12-04 16:49:09 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/praful-tripathi-1a4a07383/details/experience
+2026-12-04 16:49:13 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/praful-tripathi-1a4a07383/details/education
+2026-12-04 16:49:18 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/praful-tripathi-1a4a07383/details/skills/
+2026-12-04 16:49:22 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/praful-tripathi-1a4a07383: name='Praful Tripathi' experiences=0 educations=0 skills=0 email=False phone=False
+2026-12-04 16:49:27 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/drashti-gevariya-03b18534b
+2026-12-04 16:49:36 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/drashti-gevariya-03b18534b/details/experience
+2026-12-04 16:49:40 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/drashti-gevariya-03b18534b/details/education
+2026-12-04 16:49:44 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/drashti-gevariya-03b18534b/details/skills/
+2026-12-04 16:49:50 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/drashti-gevariya-03b18534b: name='Drashti gevariya' experiences=2 educations=0 skills=0 email=False phone=False
+2026-12-04 16:49:55 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/darshan1911
+2026-12-04 16:50:07 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/darshan1911/details/experience
+2026-12-04 16:50:11 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/darshan1911/details/education
+2026-12-04 16:50:19 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/darshan1911/details/skills/
+2026-12-04 16:50:24 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/darshan1911: name='Darshan Bhansali' experiences=6 educations=1 skills=0 email=False phone=False
+2026-12-04 16:50:30 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/aashii-vidyarthi-46321b372
+2026-12-04 16:50:45 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/aashii-vidyarthi-46321b372/details/experience
+2026-12-04 16:50:49 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/aashii-vidyarthi-46321b372/details/education
+2026-12-04 16:50:53 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/aashii-vidyarthi-46321b372/details/skills/
+2026-12-04 16:50:56 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/aashii-vidyarthi-46321b372: name='Aashii Vidyarthi' experiences=6 educations=3 skills=0 email=False phone=False
+2026-12-04 16:51:01 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/jayesh-cheedella-579285295
+2026-12-04 16:51:12 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/jayesh-cheedella-579285295/details/experience
+2026-12-04 16:51:18 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/jayesh-cheedella-579285295/details/education
+2026-12-04 16:51:24 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/jayesh-cheedella-579285295/details/skills/
+2026-12-04 16:51:28 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/jayesh-cheedella-579285295: name='Jayesh Cheedella' experiences=0 educations=2 skills=0 email=False phone=False
+2026-12-04 16:51:32 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/asvin-nigam
+2026-12-04 16:51:44 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/asvin-nigam/details/experience
+2026-12-04 16:51:48 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/asvin-nigam/details/education
+2026-12-04 16:51:54 | INFO    | linkedin_scraper.scrapers.base | Navigating to: https://www.linkedin.com/in/asvin-nigam/details/skills/
+2026-12-04 16:51:58 | INFO    | candidate_sourcing.profile_scraper | Scraped https://www.linkedin.com/in/asvin-nigam: name='Asvin Nigam' experiences=10 educations=3 skills=0 email=False phone=False
+2026-12-04 16:51:59 | INFO    | linkedin_scraper.core.browser | Browser closed

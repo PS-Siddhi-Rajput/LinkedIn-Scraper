@@ -1,0 +1,6 @@
+2026-12-04 16:39:45 | INFO    | run_sourcing | Log file: logs\sourcing_ai_engineer_20261204_163945.log
+2026-12-04 16:39:46 | INFO    | linkedin_scraper.core.browser | Browser launched (engine=chromium, headless=False)
+2026-12-04 16:39:47 | INFO    | linkedin_scraper.core.browser | Browser context and page created
+2026-12-04 16:39:48 | INFO    | linkedin_scraper.core.browser | Session loaded from linkedin_session.json
+2026-12-04 16:39:52 | WARNING | run_sourcing | Saved session linkedin_session.json is expired or logged out; attempting re-authentication...
+2026-12-04 16:40:37 | INFO    | linkedin_scraper.core.browser | Browser closed

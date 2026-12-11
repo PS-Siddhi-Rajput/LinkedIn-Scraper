@@ -1,0 +1,12 @@
+2026-12-08 10:46:51 | INFO    | run_sourcing | Log file: logs\sourcing_senior_python_backend_engineer_20261208_104651.log
+2026-12-08 10:46:56 | INFO    | linkedin_scraper.core.browser | Browser launched (engine=chromium, headless=False)
+2026-12-08 10:46:56 | INFO    | linkedin_scraper.core.browser | Browser context and page created
+2026-12-08 10:46:58 | INFO    | linkedin_scraper.core.browser | Session loaded from linkedin_session.json
+2026-12-08 10:47:00 | WARNING | run_sourcing | Saved session linkedin_session.json is expired or logged out; attempting re-authentication...
+2026-12-08 10:47:21 | WARNING | run_sourcing | Credential login requires attention: LinkedIn login form did not become visible (current URL: https://www.linkedin.com/login/).
+2026-12-08 10:47:21 | INFO    | run_sourcing | Waiting for manual LinkedIn login in browser window (timeout=300s)...
+2026-12-08 10:47:21 | INFO    | linkedin_scraper.core.auth | ⏳ Please complete the login process manually in the browser. Waiting up to 5 minutes...
+2026-12-08 10:52:12 | INFO    | linkedin_scraper.core.browser | Browser closed
+2026-12-08 10:52:12 | ERROR   | asyncio | Future exception was never retrieved
+future: <Future finished exception=Exception('Connection closed while reading from the driver')>
+Exception: Connection closed while reading from the driver

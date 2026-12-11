@@ -1,0 +1,13 @@
+Role: <Target Role Title>
+Location: <City, Country>
+
+We are looking for a <Target Role Title> with <X>+ years of experience in <core focus area>.
+
+Requirements:
+- Strong proficiency in <Primary Language / Framework 1>, <Framework 2>
+- Hands-on experience with <Database / Cloud / Tooling>
+- Experience building and deploying <Core Systems / APIs / Models>
+
+Nice to have:
+- Familiarity with <Optional Skill 1> and <Optional Skill 2>
+- Exposure to <Bonus Domain / Tooling>

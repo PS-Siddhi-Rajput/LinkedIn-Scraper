@@ -1,0 +1,514 @@
+{
+  "job_requirements": {
+    "role": "Senior Python Backend Engineer",
+    "raw_jd": "Role: Senior Python Backend Engineer\n\nWe are looking for a Backend Engineer with 3+ years of experience building scalable APIs and data pipelines.\n\nRequirements:\n- Strong proficiency in Python, FastAPI or Django, and PostgreSQL\n- Experience designing REST APIs and microservices\n- Hands-on experience with Docker and AWS\n- Familiarity with Redis or Kafka\n\nNice to have:\n- Experience with Kubernetes and Terraform\n- Exposure to Playwright or LLM workflows",
+    "location": "Bengaluru",
+    "required_skills": [
+      "Python",
+      "PostgreSQL",
+      "Redis",
+      "Django",
+      "FastAPI",
+      "REST API",
+      "Microservices",
+      "Docker",
+      "AWS",
+      "Kafka"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "Terraform",
+      "LLM",
+      "Playwright"
+    ],
+    "title_keywords": [
+      "senior",
+      "python",
+      "backend",
+      "engineer"
+    ],
+    "min_years_experience": 3.0,
+    "search_queries": [
+      "Senior Python Backend Engineer Python PostgreSQL Bengaluru",
+      "Senior Python Backend Engineer Bengaluru",
+      "Python Backend Engineer Python PostgreSQL Bengaluru",
+      "Senior Python Backend Engineer Redis Bengaluru"
+    ]
+  },
+  "total_candidates": 5,
+  "candidates": [
+    {
+      "rank": 1,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/tushar-agarwal-076393193",
+        "name": "Tushar Agarwal",
+        "headline": "Senior Software Engineer @ Bright Money | Python, Django, PostgreSQL, AWS.",
+        "location": "Bengaluru, Karnataka, India",
+        "about": "I am proficient in Data Structures and Algorithms. I have projects in OpenCV and Data Science. I have tapped into Django, its REST Framework and Node js as well. A budding competitive programmer grappling with advanced DS. In databases, I am familiar with SQL and PostgreSQL.",
+        "open_to_work": false,
+        "skills": [],
+        "experiences": [
+          {
+            "position_title": "Bright Money",
+            "institution_name": "5 yrs 4 mos",
+            "linkedin_url": "https://www.linkedin.com/company/19199917/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Development Engineer - 3",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/19199917/",
+            "from_date": "Apr 2026",
+            "to_date": "Present",
+            "duration": "9 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Development Engineer - 2",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/19199917/",
+            "from_date": "Apr 2024",
+            "to_date": "Apr 2026",
+            "duration": "2 yrs 1 mo",
+            "location": "Bengaluru, Karnataka, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "SDE-1",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/19199917/",
+            "from_date": "Jul 2023",
+            "to_date": "Mar 2024",
+            "duration": "9 mos",
+            "location": "Bangalore Urban, Karnataka, India · Remote",
+            "description": null
+          },
+          {
+            "position_title": "Backend Developer Intern",
+            "institution_name": "Internship",
+            "linkedin_url": "https://www.linkedin.com/company/19199917/",
+            "from_date": "Sep 2021",
+            "to_date": "Jun 2023",
+            "duration": "1 yr 10 mos",
+            "location": "Bangalore Urban, Karnataka, India",
+            "description": null
+          }
+        ],
+        "educations": []
+      },
+      "score": {
+        "total_score": 57.8,
+        "title_score": 18.8,
+        "required_skills_score": 14.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "Django",
+          "AWS"
+        ],
+        "missing_required_skills": [
+          "Redis",
+          "FastAPI",
+          "REST API",
+          "Microservices",
+          "Docker",
+          "Kafka"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 5.4,
+        "reasons": [
+          "Required skills: 4/10 (Python, PostgreSQL, Django, AWS)",
+          "Missing required: Redis, FastAPI, REST API, Microservices, Docker, Kafka",
+          "Experience: ~5.4 yrs (target: 3.0+ yrs)",
+          "Location (Bengaluru, Karnataka, India) matches target 'Bengaluru'"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/ramamurthy-u-g-69a543198",
+        "name": "RAMAMURTHY U G",
+        "headline": "He/Him",
+        "location": "Greater Bengaluru Area",
+        "about": "I am a Senior Software Engineer with around 6 years of hands-on experience in designing, developing, and maintaining scalable backend applications, enterprise solutions, and cloud-based microservices using Python, Django, Flask, and FastAPI.\nI specialize in building robust backend architectures, developing RESTful APIs, implementing microservices, and designing efficient database solutions. I have experience working with relational and NoSQL databases, cloud infrastructure, containerization, orchestration, and automated deployment pipelines.\nTechnical Expertise:\nBackend Development: Python, Django, Flask, FastAPI, RESTful APIs, Microservices Architecture, Asynchronous Programming, Celery, Redis.\nDatabases: SQL, Azure SQL Database, MySQL, PostgreSQL, MongoDB, SQLite, Oracle, Database Design, and Data Modelling.\nCloud Technologies: Microsoft Azure, Azure Blob Storage, Azure Active Directory (Entra ID), Azure API Management (APIM), and AWS.\nDevOps & Containerization: Docker, Kubernetes, GitHub Actions, CI/CD Pipelines, GitOps, and Infrastructure Management.\nData Engineering: Databricks, PySpark, NumPy, and Pandas.\nAI Integration: Exposure to AI technologies and integrating AI capabilities into Python-based applications.\nOperating Systems & Tools: Linux, Git, and cloud application deployment and troubleshooting.\nI have hands-on experience developing and deploying enterprise-grade, multi-tenant microservices, integrating cloud services, optimizing application performance, and implementing secure API-driven solutions.\nI also have experience porting and configuring Azure and AWS client applications on Linux platforms, along with application monitoring, logging, troubleshooting, and performance optimization.\nI enjoy solving complex engineering challenges, building scalable and maintainable backend systems, and continuously exploring emerging technologies.\nCore Interests: Python Backend Development | Cloud Engineering | Microservices | Distributed Systems | DevOps | Kubernetes | AI Integration\nI value collaboration, continuous learning, technical excellence, and delivering high-quality solutions while working with globally distributed teams.\n… more",
+        "open_to_work": false,
+        "skills": [],
+        "experiences": [
+          {
+            "position_title": "Innominds",
+            "institution_name": "Full-time · 5 yrs 9 mos",
+            "linkedin_url": "https://www.linkedin.com/company/39098/",
+            "from_date": "Hyderabad, Telangana, India",
+            "to_date": "",
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer",
+            "institution_name": "Jan 2024 - Present · 3 yrs",
+            "linkedin_url": "https://www.linkedin.com/company/39098/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Associate Software Engineer",
+            "institution_name": "Nov 2021 - Dec 2023 · 2 yrs 2 mos",
+            "linkedin_url": "https://www.linkedin.com/company/39098/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineering Trainee",
+            "institution_name": "Apr 2021 - Oct 2021 · 7 mos",
+            "linkedin_url": "https://www.linkedin.com/company/39098/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Visvesvaraya Technological University",
+            "degree": "Bachelor of Engineering - BE, Electrical, Electronics and Communications Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/8680105/",
+            "from_date": "2016",
+            "to_date": "2020",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 51.5,
+        "title_score": 6.2,
+        "required_skills_score": 31.5,
+        "preferred_skills_score": 3.8,
+        "experience_score": 0.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "Redis",
+          "Django",
+          "FastAPI",
+          "REST API",
+          "Microservices",
+          "Docker",
+          "AWS"
+        ],
+        "missing_required_skills": [
+          "Kafka"
+        ],
+        "matched_preferred_skills": [
+          "Kubernetes"
+        ],
+        "estimated_years_experience": 0.0,
+        "reasons": [
+          "Required skills: 9/10 (Python, PostgreSQL, Redis, Django, FastAPI, REST API, Microservices, Docker, AWS)",
+          "Missing required: Kafka",
+          "Preferred skills matched: Kubernetes",
+          "Experience: ~0.0 yrs (target: 3.0+ yrs)",
+          "Location (Greater Bengaluru Area) matches target 'Bengaluru'"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/dharmiik",
+        "name": "Dharmik P",
+        "headline": "Senior Software Engineer",
+        "location": "Bengaluru, Karnataka, India",
+        "about": "Senior Software Engineer at Mindtickle (ex: Innovaccer and Delhivery) with overall 4+ years of experience in real-time software development. My technical expertise includes:\n\nLanguages: Proficiency in Python, Go and Java\nFrameworks: Strong experience with Django.\nDatabases: MongoDB, Elasticsearch\nCloud Services: AWS, GCP\nMethodologies: Agile, microservices architecture.\n\nThroughout my career, I've consistently delivered high-quality solutions within fast-paced environments. I excel in designing and implementing object-oriented approaches to software development. My adaptability, attention to detail, and collaborative abilities have allowed me to thrive in dynamic teams. Also I have experience in designing distributed systems and building scalable solutions, leveraging technologies such as Elasticsearch and AWS to ensure reliability and scalability\n… more",
+        "open_to_work": false,
+        "skills": [],
+        "experiences": [
+          {
+            "position_title": "Software Engineer",
+            "institution_name": "PhonePe · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/10479149/",
+            "from_date": "May 2025",
+            "to_date": "Present",
+            "duration": "1 yr 8 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Senior Software Engineer",
+            "institution_name": "Mindtickle · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/2337411/",
+            "from_date": "Mar 2024",
+            "to_date": "Feb 2025",
+            "duration": "1 yr",
+            "location": "Pune District, Maharashtra, India",
+            "description": null
+          },
+          {
+            "position_title": "Senior Software Engineer",
+            "institution_name": "Melorra · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/13238231/",
+            "from_date": "May 2022",
+            "to_date": "Mar 2024",
+            "duration": "1 yr 11 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Development Engineer",
+            "institution_name": "Innovaccer · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/2414538/",
+            "from_date": "May 2021",
+            "to_date": "May 2022",
+            "duration": "1 yr 1 mo",
+            "location": "Noida, Uttar Pradesh, India",
+            "description": null
+          },
+          {
+            "position_title": "Software Developer",
+            "institution_name": "Delhivery · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/2312777/",
+            "from_date": "Jul 2020",
+            "to_date": "May 2021",
+            "duration": "11 mos",
+            "location": "Goa, India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Lovely Professional University",
+            "degree": "Bachelor of Technology, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/378140/",
+            "from_date": "2016",
+            "to_date": "2020",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 51.5,
+        "title_score": 12.5,
+        "required_skills_score": 14.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "Django",
+          "Microservices",
+          "AWS"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "Redis",
+          "FastAPI",
+          "REST API",
+          "Docker",
+          "Kafka"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 6.6,
+        "reasons": [
+          "Required skills: 4/10 (Python, Django, Microservices, AWS)",
+          "Missing required: PostgreSQL, Redis, FastAPI, REST API, Docker, Kafka",
+          "Experience: ~6.6 yrs (target: 3.0+ yrs)",
+          "Location (Bengaluru, Karnataka, India) matches target 'Bengaluru'"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/himanshi-katariya-b67335a3",
+        "name": "Himanshi Katariya",
+        "headline": "She/Her",
+        "location": "Bengaluru, Karnataka, India",
+        "about": "I’m a backend engineer with 7 years of experience building scalable, reliable systems. I mainly work on APIs, backend services, SQL data modeling, database query optimization, and data pipelines that need to perform well in production and handle real-world load.\n\nAWS Certified Cloud Practitioner · MTech in Computer Engineering with specialization in Data Mining \n\nOpen to: Senior Backend Engineer · SDE II / SDE III · Python Developer roles in Bengaluru or remote.  \n\nLet's connect → himanshi2888@gmail.com\n… more",
+        "open_to_work": true,
+        "skills": [],
+        "experiences": [
+          {
+            "position_title": "Lead Software Engineer",
+            "institution_name": "AIRBUS GROUP INDIA PVT Ltd · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/2734/",
+            "from_date": "Apr 2022",
+            "to_date": "Present",
+            "duration": "4 yrs 9 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Senior Analyst",
+            "institution_name": "HCLTech · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/1756/",
+            "from_date": "Jun 2018",
+            "to_date": "Apr 2022",
+            "duration": "3 yrs 11 mos",
+            "location": "Noida, Uttar Pradesh, India · On-site",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "J.C. Bose University of Science and Technology, YMCA",
+            "degree": "Master of Technology, CE",
+            "linkedin_url": "https://www.linkedin.com/school/13337543/",
+            "from_date": null,
+            "to_date": null,
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 44.5,
+        "title_score": 12.5,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "AWS"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "Redis",
+          "Django",
+          "FastAPI",
+          "REST API",
+          "Microservices",
+          "Docker",
+          "Kafka"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 8.7,
+        "reasons": [
+          "Required skills: 2/10 (Python, AWS)",
+          "Missing required: PostgreSQL, Redis, Django, FastAPI, REST API, Microservices, Docker, Kafka",
+          "Experience: ~8.7 yrs (target: 3.0+ yrs)",
+          "Location (Bengaluru, Karnataka, India) matches target 'Bengaluru'"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/siddhantkhandelwal",
+        "name": "Siddhant Khandelwal",
+        "headline": "Senior Software Engineer at Rubrik",
+        "location": "Bengaluru, Karnataka, India",
+        "about": "“Amazing! All the best Alex Mathai !”",
+        "open_to_work": false,
+        "skills": [],
+        "experiences": [
+          {
+            "position_title": "Rubrik",
+            "institution_name": "Full-time · 4 yrs 9 mos",
+            "linkedin_url": "https://www.linkedin.com/company/4840301/",
+            "from_date": "Bengaluru, Karnataka, India",
+            "to_date": "",
+            "duration": "On-site",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Senior Software Engineer",
+            "institution_name": "Nov 2026 - Present · 2 mos",
+            "linkedin_url": "https://www.linkedin.com/company/4840301/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer II",
+            "institution_name": "Oct 2023 - Oct 2026 · 3 yrs 1 mo",
+            "linkedin_url": "https://www.linkedin.com/company/4840301/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer",
+            "institution_name": "Apr 2022 - Sep 2023 · 1 yr 6 mos",
+            "linkedin_url": "https://www.linkedin.com/company/4840301/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer",
+            "institution_name": "Samsung R&D Institute India · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/33926293/",
+            "from_date": "Jun 2021",
+            "to_date": "Mar 2022",
+            "duration": "10 mos",
+            "location": "Bengaluru, Karnataka, India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Birla Institute of Technology and Science, Pilani",
+            "degree": "BE, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/739903/",
+            "from_date": "Aug 2017",
+            "to_date": "May 2021",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 26.5,
+        "title_score": 12.5,
+        "required_skills_score": 0.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 4.0,
+        "location_score": 10.0,
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "Redis",
+          "Django",
+          "FastAPI",
+          "REST API",
+          "Microservices",
+          "Docker",
+          "AWS",
+          "Kafka"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.8,
+        "reasons": [
+          "Required skills: 0/10",
+          "Missing required: Python, PostgreSQL, Redis, Django, FastAPI, REST API, Microservices, Docker, AWS, Kafka",
+          "Experience: ~0.8 yrs (target: 3.0+ yrs)",
+          "Location (Bengaluru, Karnataka, India) matches target 'Bengaluru'"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2035 @@
+{
+  "job_requirements": {
+    "role": "AI Engineer",
+    "raw_jd": "Role: AI Engineer\nLocation: Ahmedabad\n\nWe are looking for an AI Engineer with more than 1 year of experience building and deploying generative AI and machine learning applications.\n\nRequirements:\n- Strong proficiency in Python and FastAPI\n- Hands-on experience with LLM workflows, RAG pipelines, and NLP\n- Solid foundation in Machine Learning and PyTorch\n- Experience working with SQL, PostgreSQL, and Docker\n\nNice to have:\n- Familiarity with AWS or GCP\n- Exposure to Kubernetes and TensorFlow",
+    "location": "Ahmedabad",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "FastAPI",
+      "Docker",
+      "Machine Learning",
+      "NLP",
+      "LLM",
+      "RAG",
+      "PyTorch"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "TensorFlow"
+    ],
+    "title_keywords": [
+      "ai",
+      "engineer"
+    ],
+    "min_years_experience": 1.0,
+    "search_queries": [
+      "AI Engineer Python SQL Ahmedabad",
+      "AI Engineer Ahmedabad",
+      "AI Engineer PostgreSQL Ahmedabad"
+    ]
+  },
+  "total_candidates": 20,
+  "candidates": [
+    {
+      "rank": 1,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/prajapati-dipika",
+        "name": "DIPIKA PRAJAPATI",
+        "headline": "AI- ML Engineer | Generative AI | NLP | LLM | Deep Learning | Machine Learning | SQL | n8n | AWS | AWS Bedrock |",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "AI/ML Engineer \n\nI am an AI/ML Engineer specializing in Generative AI, Large Language Models, and enterprise-grade AI systems. I build production-ready AI solutions that combine LLMs, vector databases, automation, and cloud infrastructure to solve real business problems.\n\nCurrently at Cynops Software, I design and deploy multi-agent RAG systems, image-to-image pipelines, and intelligent AI workflows using LangChain, LangGraph, FAISS, Qdrant, Weaviate, and Chroma. I work extensively with LoRA fine-tuning, transformer re-ranking models, embeddings, and domain-specific LLM optimization, deploying solutions on AWS (Bedrock, Lambda, EC2, DynamoDB, Cognito) and GCP (Vertex AI, Compute Engine).\n\nPreviously at Karma Technolabs, I delivered LLM-powered chatbots, RAG pipelines, and fine-tuned models for real clients, working in agile sprints and directly aligning AI outputs with business needs. I have hands-on experience in NLP, summarization, classification, sentiment analysis, and document intelligence using Hugging Face, transformers, and modern AI frameworks.\n\nSome of the systems I have built include:\n\nEnterprise AI chatbots using AWS Bedrock with long-term memory, vector search, and scalable Lambda deployments\n\nAI-powered document intelligence platforms for policy alignment, compliance, and knowledge graphs using Neo4j\n\nMulti-agent SQL + AI systems that generate, execute, and explain queries over live databases\n\nAI-driven business automation platforms using n8n, FastAPI, Docker, and cloud-based microservices\n\nI enjoy working on problems where LLMs meet real-world data, workflows, and scale — from retrieval-augmented generation to intelligent agents, automation, and decision-making systems.\n\nIf you're building or scaling AI products, GenAI platforms, or data-driven automation, let’s connect.\n\n📩 Email: itsprajapatidipika@gmail.com\n\n🔗 LinkedIn: linkedin.com/in/prajapati-dipika\n… more",
+        "email": "itsprajapatidipika@gmail.com",
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/prajapati-dipika/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "AI engineee",
+            "institution_name": "Specurity · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/107069356/",
+            "from_date": "Aug 2026",
+            "to_date": "Present",
+            "duration": "5 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Generative AI Engineer",
+            "institution_name": "WebDataGuru · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/6409391/",
+            "from_date": "Apr 2026",
+            "to_date": "Jul 2026",
+            "duration": "4 mos",
+            "location": "On-site",
+            "description": null
+          },
+          {
+            "position_title": "AI Developer",
+            "institution_name": "Cynops Software Private Limited · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/81872014/",
+            "from_date": "May 2025",
+            "to_date": "Mar 2026",
+            "duration": "11 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "AI/ML Engineer",
+            "institution_name": "Karma Technolabs · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/81623716/",
+            "from_date": "Apr 2024",
+            "to_date": "Apr 2025",
+            "duration": "1 yr 1 mo",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Data Analyst Intern",
+            "institution_name": "Fingertips · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/28690435/",
+            "from_date": "Oct 2023",
+            "to_date": "Mar 2024",
+            "duration": "6 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Jain (Deemed-to-be University)",
+            "degree": "Data science, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/611690/",
+            "from_date": "Jan 2024",
+            "to_date": "May 2024",
+            "description": null
+          },
+          {
+            "institution_name": "LJ University",
+            "degree": "Master of Business Administration - MBA, Marketing/Marketing Management, General",
+            "linkedin_url": "https://www.linkedin.com/school/68960090/",
+            "from_date": "Aug 2020",
+            "to_date": "Aug 2022",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 82.0,
+        "title_score": 25.0,
+        "required_skills_score": 24.5,
+        "preferred_skills_score": 7.5,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "SQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG"
+        ],
+        "missing_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [
+          "AWS",
+          "GCP"
+        ],
+        "estimated_years_experience": 3.2,
+        "reasons": [
+          "Required skills: 7/10 (SQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG)",
+          "Missing required: Python, PostgreSQL, PyTorch",
+          "Preferred skills matched: AWS, GCP",
+          "Experience: ~3.2 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/pratham-sandesara",
+        "name": "Pratham Sandesara",
+        "headline": "AI/ML Engineer | LLMs & Applied Machine Learning | Scalable Backend Systems (Python, PyTorch, Django) | BTech CS @ Ahmedabad University",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "Undergraduate student (B.Tech CSE, Ahmedabad University, Class of 2027) building end-to-end machine learning systems — from model development to production deployment.\n \nMy work spans LLM-powered applications, applied machine learning, and intelligent automation. I built a brain tumour segmentation pipeline using Random Forest on multi-modal MRI data (BraTS dataset), achieving a 0.77 Dice Score as a computationally efficient alternative to deep learning approaches. I designed NeuroX, an AI-powered assessment platform that uses LLMs to generate resume-aware technical interviews with automated, semantic-similarity-based evaluation. I've also applied AI to civic infrastructure through SevaSetu, an AI-enabled governance platform sustaining 280+ requests/second at sub-200ms latency.\n \nAlongside ML, I build the backend systems that make these models usable in production — REST APIs, database architecture, and scalable infrastructure using Python, Django, Node.js, Docker, and AWS.\n \nCore stack: Python · PyTorch · TensorFlow · Scikit-learn · Django · SQL · REST APIs · AWS · Large Language Models (LLMs) · Docker\n \nOpen to AI/ML internships and research roles — especially in LLMs and applied machine learning.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/pratham-sandesara/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Software Engineering Intern – AI & Backend",
+            "institution_name": "MSP Concepts · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/3647502/",
+            "from_date": "May 2026",
+            "to_date": "Jul 2026",
+            "duration": "3 mos",
+            "location": "Ahmedabad, Gujarat, India",
+            "description": null
+          },
+          {
+            "position_title": "Ahmedabad University IEEE SB",
+            "institution_name": "2 yrs 3 mos",
+            "linkedin_url": "https://www.linkedin.com/company/66591612/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Joint Secretary",
+            "institution_name": "May 2025 - Apr 2026 · 1 yr",
+            "linkedin_url": "https://www.linkedin.com/company/66591612/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Committee Member",
+            "institution_name": "Feb 2024 - Jun 2025 · 1 yr 5 mos",
+            "linkedin_url": "https://www.linkedin.com/company/66591612/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Ahmedabad University",
+            "degree": "Bachelor of Technology - BTech, Computer Science and Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/1304758/",
+            "from_date": "Aug 2023",
+            "to_date": "May 2027",
+            "description": null
+          },
+          {
+            "institution_name": "Solaris Public School - India",
+            "degree": null,
+            "linkedin_url": "https://www.linkedin.com/school/7840232/",
+            "from_date": "Jun 2021",
+            "to_date": "May 2023",
+            "description": null
+          },
+          {
+            "institution_name": "Som Lalit School - India",
+            "degree": null,
+            "linkedin_url": "https://www.linkedin.com/school/7817984/",
+            "from_date": "Jun 2009",
+            "to_date": "May 2021",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 78.5,
+        "title_score": 25.0,
+        "required_skills_score": 21.0,
+        "preferred_skills_score": 7.5,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Docker",
+          "Machine Learning",
+          "LLM",
+          "PyTorch"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "NLP",
+          "RAG"
+        ],
+        "matched_preferred_skills": [
+          "AWS",
+          "TensorFlow"
+        ],
+        "estimated_years_experience": 2.7,
+        "reasons": [
+          "Required skills: 6/10 (Python, SQL, Docker, Machine Learning, LLM, PyTorch)",
+          "Missing required: PostgreSQL, FastAPI, NLP, RAG",
+          "Preferred skills matched: AWS, TensorFlow",
+          "Experience: ~2.7 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/mayankjn11",
+        "name": "Mayank Jain",
+        "headline": "AI Engineer @ Intive | Senior Software engineer | Driving AI/ML Innovation | Leveraging LLMs for Innovative Solutions | Ahmedabad | Bengaluru",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "AI/ML Engineer with 8+ years of experience delivering production-grade AI solutions, specializing in LLMs, generative AI, and scalable ML systems.\n \nStrong expertise with GPT, LLaMA, Mistral, TensorFlow, and PyTorch, with a track record of building and deploying end-to-end solutions including conversational AI, RAG pipelines, and real-time ML systems. Experienced in taking models from prototype to production with a focus on performance, reliability, and business impact.\n \nWorked across AI-driven platforms such as interview automation systems, intelligent chatbots, and computer vision applications. Comfortable operating in fast-paced environments, collaborating with cross-functional teams, and owning the full development lifecycle.\n \nCurrently focused on LLM orchestration, AI automation, and production-scale deployments.\n \nOpen to high-impact roles in AI/ML where I can contribute to building scalable, real-world systems.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/mayankjn11/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Artificial Intelligence Engineer",
+            "institution_name": "intive · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/15213848/",
+            "from_date": "Dec 2023",
+            "to_date": "Present",
+            "duration": "3 yrs 1 mo",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Senior Software Engineer",
+            "institution_name": "BDB.ai · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/10043124/",
+            "from_date": "Jul 2022",
+            "to_date": "Dec 2023",
+            "duration": "1 yr 6 mos",
+            "location": "Bangalore Urban, Karnataka, India",
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer",
+            "institution_name": "CoodeIT Solutions Pvt Ltd · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/31055508/",
+            "from_date": "Apr 2021",
+            "to_date": "Jul 2022",
+            "duration": "1 yr 4 mos",
+            "location": "Greater Ahmedabad Area",
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer",
+            "institution_name": "Epistic Technologies Pvt. Ltd. · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/18050980/",
+            "from_date": "Nov 2018",
+            "to_date": "Apr 2021",
+            "duration": "2 yrs 6 mos",
+            "location": "Ahmedabad, Gujarat, India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "SAL INSTITUTE OF TECH. & ENGG. RESEARCH, AHMEDABAD 067",
+            "degree": "Bachelor of Engineering (BE), Computer Software Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/15117954/",
+            "from_date": "2014",
+            "to_date": "2018",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 67.8,
+        "title_score": 25.0,
+        "required_skills_score": 14.0,
+        "preferred_skills_score": 3.8,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Machine Learning",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP"
+        ],
+        "matched_preferred_skills": [
+          "TensorFlow"
+        ],
+        "estimated_years_experience": 8.4,
+        "reasons": [
+          "Required skills: 4/10 (Machine Learning, LLM, RAG, PyTorch)",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, NLP",
+          "Preferred skills matched: TensorFlow",
+          "Experience: ~8.4 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/harshrajsinh-solanki-1b8629172",
+        "name": "Harshrajsinh Solanki",
+        "headline": "Data & AI Engineer @ TCS | Data, Analytics & AI/ML | Azure | AWS |  Power BI | Data Science | Ex - ISRO |",
+        "location": "Greater Ahmedabad Area",
+        "about": "I am a focused and a very enthusiastic person, keen to learn new things and technologies. I have keen interest in problem solving and data engineering, data analytics and data science technologies. I assure to compound constant efforts to make my skills and knowledge better so as to contribute the best to the organization and society.\n\nCurrently, I am an Data & AI Engineer with extensive experience in building Big Data Systems to provide a Unified Data Analytics Platform.\n\nWith experience in conceptualizing and implementing data pipelines, I am responsible for converting data into informational insights which helps the organization to make data-driven decisions.\n\nI have experience working with Manufacturing Client in TCS and MDPD/ODPD and Scientific Domain in ISRO.\n\nKey Competencies:-\n- Designing Big Data ETL pipelines\n- Staging, transforming and loading structured and semi structured data into database to build data Platform for Analytics.\n- Strategic Planning and Implementation - Management and Communication\n\nTechnologies:-\n- Azure Data Factory (ADF)\n- Azure SQL Database (SQL)\n- Azure Blob Storage\n- Azure Logic App\n- Azure Function App\n- Hadoop\n- Amazon EC2\n- Amazon S3 (Simple Storage Service)\n- AWS EMR\n- DAG (Directed Acyclic Graph)\n- Python\n- Pyspark\n- Snowflake\n- Power BI\n- IBM Datastage (On-Prem ETL Tool)\n- LLM, SLM \n- CNN \n… more",
+        "email": "harshrajsinhsolanki22@gmail.com",
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/harshrajsinh-solanki-1b8629172/",
+            "label": null
+          },
+          {
+            "type": "email",
+            "value": "harshrajsinhsolanki22@gmail.com",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Data & AI Engineer",
+            "institution_name": "Tata Consultancy Services · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/1353/",
+            "from_date": "Jun 2022",
+            "to_date": "Present",
+            "duration": "4 yrs 7 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Machine Learning Research Intern",
+            "institution_name": "ISRO - Indian Space Research Organization · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/13302858/",
+            "from_date": "Jan 2022",
+            "to_date": "May 2022",
+            "duration": "5 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Nirma University",
+            "degree": "Bachelor of Technology - BTech, Computer Science and Engineering (CSE)",
+            "linkedin_url": "https://www.linkedin.com/school/15096420/",
+            "from_date": "Jun 2018",
+            "to_date": "Jun 2022",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 67.8,
+        "title_score": 25.0,
+        "required_skills_score": 14.0,
+        "preferred_skills_score": 3.8,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Machine Learning",
+          "LLM"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [
+          "AWS"
+        ],
+        "estimated_years_experience": 5.0,
+        "reasons": [
+          "Required skills: 4/10 (Python, SQL, Machine Learning, LLM)",
+          "Missing required: PostgreSQL, FastAPI, Docker, NLP, RAG, PyTorch",
+          "Preferred skills matched: AWS",
+          "Experience: ~5.0 yrs (target: 1.0+ yrs)",
+          "Location (Greater Ahmedabad Area) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/parshwa-panchiwala",
+        "name": "Parshwa Panchiwala",
+        "headline": "AI Engineer · WhatsApp lead assistants for real estate builders & agencies · Product listings for D2C brands · Also build production AI systems: video generation, voice agents, and business automation · Ahmedabad",
+        "location": "Greater Ahmedabad Area",
+        "about": "I build AI that does real work, not just demos.\n\nRight now I build two things:\n\n→ WhatsApp lead assistants for real estate builders and agencies (white-label for agencies)\nA buyer taps your ad at 9 pm and gets a true answer in seconds, from that week's price sheet. It asks a few questions, books a site visit and hands the chat to a person with a short note. It adds the RERA or permit line to every price reply, says it's automated, and stops when someone types STOP. Any number that isn't in the sheet is blocked in code.\n\n→ Product listings for D2C and handloom brands\nTitles, bullet points, attributes and image checks from your own product sheet, written to each marketplace's rules and ready for upload. No made-up claims: if a fabric isn't certified organic, the listing won't say so.\n\nHow I work:\n• Every build comes with a test report before it goes live: the rude message, the \"best price?\", the other language, the \"I want a human\".\n• I say honestly when AI isn't the fix, or when a ready-made tool is enough.\n• I build it myself and bring in help when needed. You talk to me throughout.\n\nMy background is production AI: video generation pipelines, real-time voice agents and content automation. The lesson that stuck: the AI is the easy part. What breaks is echo on real phones, a price that changed last week, a reply that sounds like a template.\n\nTools: Python · FastAPI · LLMs and AI agents · WhatsApp Cloud API · FFmpeg · AWS\n\nBuilders and agencies: if your WhatsApp leads wait until morning, message me. Brands in Ahmedabad: happy to meet in person.\n… more",
+        "email": "parshwapanchiwala@gmail.com",
+        "phone": null,
+        "open_to_work": false,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/parshwa-panchiwala/",
+            "label": null
+          },
+          {
+            "type": "email",
+            "value": "parshwapanchiwala@gmail.com",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "BOSC Tech Labs Private Limited",
+            "institution_name": "1 yr",
+            "linkedin_url": "https://www.linkedin.com/company/14416389/",
+            "from_date": "Gandhinagar, Gujarat, India",
+            "to_date": "",
+            "duration": "On-site",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Jr. AI/ML Engineer",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/14416389/",
+            "from_date": "Jun 2026",
+            "to_date": "Present",
+            "duration": "7 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "AI/ML Intern",
+            "institution_name": "Internship",
+            "linkedin_url": "https://www.linkedin.com/company/14416389/",
+            "from_date": "Jan 2026",
+            "to_date": "Jun 2026",
+            "duration": "6 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Data Science Intern",
+            "institution_name": "Arth Infosoft pvt. ltd. · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/919598/",
+            "from_date": "May 2025",
+            "to_date": "Jul 2025",
+            "duration": "3 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Data Analyst",
+            "institution_name": "Grownited Private Limited · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/75060330/",
+            "from_date": "Jun 2024",
+            "to_date": "Jul 2024",
+            "duration": "2 mos",
+            "location": "Ahmedabad, Gujarat, India",
+            "description": null
+          },
+          {
+            "position_title": "Data Scientist",
+            "institution_name": "Unified Mentor Private Limited · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/100003743/",
+            "from_date": "Jun 2024",
+            "to_date": "Jul 2024",
+            "duration": "2 mos",
+            "location": "Gurugram, Haryana, India · Remote",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Pandit Deendayal Energy University",
+            "degree": "Bachelor of Technology - BTech, Information Communication Technology",
+            "linkedin_url": "https://www.linkedin.com/school/15128970/",
+            "from_date": "Aug 2023",
+            "to_date": "May 2026",
+            "description": null
+          },
+          {
+            "institution_name": "LJ University",
+            "degree": "Diploma IT, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/68960090/",
+            "from_date": "May 2021",
+            "to_date": "Jun 2023",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 67.8,
+        "title_score": 25.0,
+        "required_skills_score": 14.0,
+        "preferred_skills_score": 3.8,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "FastAPI",
+          "Machine Learning",
+          "LLM"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "PostgreSQL",
+          "Docker",
+          "NLP",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [
+          "AWS"
+        ],
+        "estimated_years_experience": 2.7,
+        "reasons": [
+          "Required skills: 4/10 (Python, FastAPI, Machine Learning, LLM)",
+          "Missing required: SQL, PostgreSQL, Docker, NLP, RAG, PyTorch",
+          "Preferred skills matched: AWS",
+          "Experience: ~2.7 yrs (target: 1.0+ yrs)",
+          "Location (Greater Ahmedabad Area) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/harsh-mer623",
+        "name": "Harsh Mer",
+        "headline": "AI Data Engineer @Exillar | Building Scalable Pipelines & Agents | Community Organizer @GDG Ahmedabad",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "𝗧𝘂𝗿𝗻𝗶𝗻𝗴 \"𝘄𝗲 𝘀𝗵𝗼𝘂𝗹𝗱 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗲 𝘁𝗵𝗮𝘁\" 𝗶𝗻𝘁𝗼 \"𝗶𝘁 𝗿𝘂𝗻𝘀 𝗶𝘁𝘀𝗲𝗹𝗳 𝗻𝗼𝘄.\"\n\nI don't just move data; 𝗜 𝗱𝗲𝘀𝗶𝗴𝗻 𝘁𝗵𝗲 𝗲𝗰𝗼𝘀𝘆𝘀𝘁𝗲𝗺𝘀 𝘄𝗵𝗲𝗿𝗲 𝗶𝘁 𝗹𝗶𝘃𝗲𝘀. As a Workflow Architect, I'm obsessed with the space where messy human problems meet elegant, scalable code. My work focuses on 𝗯𝗿𝗶𝗱𝗴𝗶𝗻𝗴 𝘁𝗵𝗲 𝗴𝗮𝗽 𝗯𝗲𝘁𝘄𝗲𝗲𝗻 𝗿𝗮𝘄 𝗽𝗼𝘁𝗲𝗻𝘁𝗶𝗮𝗹 𝗮𝗻𝗱 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 𝗿𝗲𝗮𝗹𝗶𝘁𝘆.\n\nWhether I'm orchestrating pipelines with Snowflake & Airflow, building custom AI agents in n8n, or writing the Python logic that ties it all together, the goal is always the same: 𝗯𝘂𝗶𝗹𝗱 𝘀𝘆𝘀𝘁𝗲𝗺𝘀 𝘁𝗵𝗮𝘁 𝘀𝗮𝘃𝗲 𝘁𝗶𝗺𝗲 𝗮𝗻𝗱 𝘀𝗮𝗻𝗶𝘁𝘆.\n\n𝗪𝗵𝗮𝘁 𝗜 𝗯𝗿𝗶𝗻𝗴 𝘁𝗼 𝘁𝗵𝗲 𝘁𝗮𝗯𝗹𝗲:\n𝗧𝗵𝗲 𝗦𝘁𝗮𝗰𝗸: Snowflake, Airflow, Python, AWS, LLM and many.\n𝗧𝗵𝗲 𝗠𝗶𝗻𝗱𝘀𝗲𝘁: Moving from \"does it work locally?\" to \"does it scale globally?\"\n𝗧𝗵𝗲 𝗩𝗼𝗶𝗰𝗲: When I'm not debugging pipelines at Exillar, I'm building the tech ecosystem in Rajkot. From organizing Cloud Community Days to speaking on stage at GDG, I believe the best engineering insights happen when we open-source our learning.\nBuilding something complex? 𝗟𝗲𝘁'𝘀 𝗺𝗮𝗸𝗲 𝗶𝘁 𝘀𝗶𝗺𝗽𝗹𝗲\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/harsh-mer623/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Exillar",
+            "institution_name": "Full-time · 2 yrs",
+            "linkedin_url": "https://www.linkedin.com/company/90971649/",
+            "from_date": "Ahmedabad, Gujarat, India",
+            "to_date": "",
+            "duration": "On-site",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "AI Data Engineer",
+            "institution_name": "Jul 2025 - Present · 1 yr 6 mos",
+            "linkedin_url": "https://www.linkedin.com/company/90971649/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Data Engineer Intern",
+            "institution_name": "Jan 2025 - Jun 2025 · 6 mos",
+            "linkedin_url": "https://www.linkedin.com/company/90971649/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Outreach Lead",
+            "institution_name": "dotENV Community · Part-time",
+            "linkedin_url": "https://www.linkedin.com/company/105143058/",
+            "from_date": "Oct 2024",
+            "to_date": "Oct 2026",
+            "duration": "2 yrs 1 mo",
+            "location": "Hybrid",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Gujarat Technological University (GTU)",
+            "degree": "Bachelor of Engineering - BE, Computer Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/15114491/",
+            "from_date": "Jun 2021",
+            "to_date": "May 2025",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 60.8,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 3.8,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "LLM"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [
+          "AWS"
+        ],
+        "estimated_years_experience": 6.1,
+        "reasons": [
+          "Required skills: 2/10 (Python, LLM)",
+          "Missing required: SQL, PostgreSQL, FastAPI, Docker, Machine Learning, NLP, RAG, PyTorch",
+          "Preferred skills matched: AWS",
+          "Experience: ~6.1 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/nishant-jha-b733b21a5",
+        "name": "Nishant Jha",
+        "headline": "Data Engineer | Adani AI Labs | Ahmedabad | BIT MESRA",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "I am a Data & Analytics Engineer with 2+ years of experience building scalable data platforms and enterprise-grade ETL pipelines that transform complex datasets into actionable business intelligence.\nAt Adani AI-Labs, I have designed and implemented centralized analytics solutions across enterprise applications, enabling leadership to make data-driven decisions backed by reliable KPI tracking and user behavior insights. My work has directly improved project planning efficiency by 25–30%, enhanced operational performance by 35% through IoT data analysis, and reduced manual reporting efforts by 50% via automation.\nI specialize in developing end-to-end data pipelines using Python, SQL, Apache Spark, and Azure data platforms. From ingestion and transformation to modeling and analytics enablement, I focus on building scalable, high-performance data architectures that support BI, workforce analytics, and operational intelligence.\nBeyond engineering pipelines, I am passionate about uncovering patterns through exploratory data analysis and translating raw data into strategic insights that drive measurable impact.\nMy goal is Build data systems that are reliable, scalable, and capable of powering smarter business decisions.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/nishant-jha-b733b21a5/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Data Engineer",
+            "institution_name": "Adani AI Labs · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/101688576/",
+            "from_date": "Sep 2023",
+            "to_date": "Present",
+            "duration": "3 yrs 4 mos",
+            "location": null,
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Birla Institute of Technology, Mesra",
+            "degree": "Bachelor of Technology - BTech, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/565417/",
+            "from_date": "2019",
+            "to_date": "2023",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 57.0,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 3.3,
+        "reasons": [
+          "Required skills: 2/10 (Python, SQL)",
+          "Missing required: PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~3.3 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/sanyamgarg9817",
+        "name": "Sanyam Garg",
+        "headline": "AI/ML Engineer at ISRO Ahmedabad | ServiceNow Certified System Administrator | Python Developer | Certified Ethical Hacker (EC-Council) | Leadership | Cyber Security Expert | Data Analytics Enthusiast",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "Result-Driven computer science cyber security student.Passionate about coding and learning user friendly software application and testing. Currently dealing mainly with machine learning and artificial intelligence so that I can go according to the trends going on the market. Excellent problem solving skills and ability to perform well in a team as I am part of the several events in college as an organizer, volunteer and co-host.",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/sanyamgarg9817/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Space Mission Support",
+            "institution_name": "ISRO - Indian Space Research Organization · Apprenticeship",
+            "linkedin_url": "https://www.linkedin.com/company/13302858/",
+            "from_date": "Feb 2025",
+            "to_date": "Feb 2026",
+            "duration": "1 yr 1 mo",
+            "location": "SAC- Ahmedabad · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Researcher",
+            "institution_name": "ISRO - Indian Space Research Organization · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/13302858/",
+            "from_date": "Mar 2024",
+            "to_date": "Jul 2024",
+            "duration": "5 mos",
+            "location": "Ahemdabad  · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Machine Learning Intern",
+            "institution_name": "Suvidha Foundation (Suvidha Mahila Mandal) · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/75051422/",
+            "from_date": "Feb 2024",
+            "to_date": "Mar 2024",
+            "duration": "2 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Python Developer",
+            "institution_name": "upSkill Campus · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/86778649/",
+            "from_date": "Jun 2023",
+            "to_date": "Jul 2023",
+            "duration": "2 mos",
+            "location": "Remote · Remote",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "JECRC University",
+            "degree": "Bachelor of Technology - BTech, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/2782627/",
+            "from_date": "Jan 2020",
+            "to_date": "Jul 2024",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 57.0,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 1.8,
+        "reasons": [
+          "Required skills: 2/10 (Python, Machine Learning)",
+          "Missing required: SQL, PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~1.8 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/riyank036",
+        "name": "Riyank Patel",
+        "headline": "Data Science Intern @ Niti.ai  | Aspiring Data Scientist & Gen AI Engineer | Python, Pandas, Scikit-learn, SQL | Data Cleaning, EDA, Model Evaluation | Open to Fresher Roles | Ahmedabad",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "“Best wishes Sujal Patel 🤞”",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/riyank036/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Data Science Intern",
+            "institution_name": "Niti.ai · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/96071205/",
+            "from_date": "Dec 2025",
+            "to_date": "Present",
+            "duration": "1 yr 1 mo",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Web Development Intern",
+            "institution_name": "Prodigy InfoTech",
+            "linkedin_url": "https://www.linkedin.com/company/92572559/",
+            "from_date": "Oct 2024",
+            "to_date": "Nov 2024",
+            "duration": "2 mos",
+            "location": null,
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Veer Narmad South Gujarat University, Surat",
+            "degree": "BCA – Bachelor of Computer Applications",
+            "linkedin_url": "https://www.linkedin.com/school/781160/",
+            "from_date": "Nov 2021",
+            "to_date": "Apr 2024",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 57.0,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 1.2,
+        "reasons": [
+          "Required skills: 2/10 (Python, SQL)",
+          "Missing required: PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~1.2 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/rutvik-chauhan25",
+        "name": "Rutvik Chauhan",
+        "headline": "AI Developer",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "🦀 Why AI agents keep forgetting everything (and how to actually fix it)?\n\nAI agents are everywhere right now — coding for us, managing our inbox, running whole workflows. But most of them share one quiet, expensive flaw: they have terrible memory.\n\nHere's how most teams try to solve it, and why each attempt falls short:\n📝 Markdown notes — Simple, readable, and the default in most agent tools. But the agent ends up reloading a massive pile of text every single time, hoping something useful is in there. Wasteful, repetitive, and it still forgets the plot the next day.\n\n🧩 \"Skills\" — Pre-written instructions the agent loads for specific tasks. Helpful in theory, but if it loads the wrong skill — or misses the next one in the chain — the task still fails. Same root problem, new packaging.\n\n🔌 Pluggable memory tools — Frameworks that treat memory as a callable command: remember, retrieve, forget. Cleaner architecture, but underneath, it's still just text files. And now there's a new risk: one wrong command and the agent wipes its own memory.\n\n📊 Vector databases — The popular fix. Store everything as embeddings, retrieve by similarity. Real improvement — until you realize \"similar\" isn't the same as \"actually related.\" The agent grabs facts that sound close enough, not facts that are truly connected. That's exactly how hallucinations creep in on complex, multi-step questions.\n\n🕸️ The real fix: Graphs. Instead of storing what \"sounds similar,\" a graph stores actual relationships — this connects to that, this depends on that. Pair graph traversal with vector search (vectors find a good starting point, the graph follows the real connections from there) and you get answers that are accurate, explainable, and auditable — you can literally see the path that produced the answer.\n\nPicture two AI agents given the exact same data, asked the exact same question — say, \"find anything exposed to the internet running outdated software.\" The vector-based one gives a vague, unhelpful shrug. The graph-based one names the exact device and traces the exact path to it. Same data, completely different outcome.\n\nAnd the good news: you don't need to be a database expert to build this. Modern AI tools can write the graph queries and extraction logic themselves — you just need to understand the shape of the problem.\nAs AI agents move from cool demos to real, ongoing coworkers, memory architecture will matter just as much as which model powers them. The teams that get this right will build agents people can actually trust with real work.\n\nHas anyone else hit the \"vector search gives confident but wrong answers\" problem in production? Curious how you've solved it.\n\n#AI #AIAgents #GraphRAG #KnowledgeGraphs #GenerativeAI #AgenticAI #MachineLearning #DataEngineering\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": false,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/rutvik-chauhan25/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "rutvikchauhan-portfolio.vercel.app (Portfolio) rutvikchauhan-portfolio.vercel.app",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Associate AI Engineer",
+            "institution_name": "E2M · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/2745478/",
+            "from_date": "Feb 2026",
+            "to_date": "Present",
+            "duration": "11 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Jr AI Developer",
+            "institution_name": "bEdge Tech Services · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/106964723/",
+            "from_date": "Jul 2025",
+            "to_date": "Jan 2026",
+            "duration": "7 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Associate Data Scientist",
+            "institution_name": "atQor · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/1158536/",
+            "from_date": "Dec 2024",
+            "to_date": "May 2025",
+            "duration": "6 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Data Science Intern",
+            "institution_name": "Petpooja · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/10360663/",
+            "from_date": "May 2024",
+            "to_date": "Dec 2024",
+            "duration": "8 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Gujarat University",
+            "degree": "M.sc AI & ML",
+            "linkedin_url": "https://www.linkedin.com/school/3950092/",
+            "from_date": "Oct 2022",
+            "to_date": "Jun 2024",
+            "description": null
+          },
+          {
+            "institution_name": "Gujarat University",
+            "degree": "B.SC PHYSICS",
+            "linkedin_url": "https://www.linkedin.com/school/3950092/",
+            "from_date": "Jul 2017",
+            "to_date": "Sep 2020",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 53.5,
+        "title_score": 25.0,
+        "required_skills_score": 3.5,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 2.7,
+        "reasons": [
+          "Required skills: 1/10 (Machine Learning)",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~2.7 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 11,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/samrat-gupta-701a5814",
+        "name": "Samrat Gupta",
+        "headline": "Associate Professor, Information Systems | School of AI, Indian Institute of Management Ahmedabad",
+        "location": "Greater Ahmedabad Area",
+        "about": null,
+        "email": null,
+        "phone": null,
+        "open_to_work": false,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/samrat-gupta-701a5814/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Associate Professor, School of AI, IIM Ahmedabad",
+            "institution_name": "Krishnamurthy Tandon School of Artificial Intelligence · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/114264293/",
+            "from_date": "Aug 2026",
+            "to_date": "Present",
+            "duration": "5 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Engineer",
+            "institution_name": "DXC Technology · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/16198010/",
+            "from_date": "Dec 2009",
+            "to_date": "Jun 2013",
+            "duration": "3 yrs 7 mos",
+            "location": "Greater Chennai Area",
+            "description": null
+          },
+          {
+            "position_title": "Intern",
+            "institution_name": "The Energy and Resources Institute",
+            "linkedin_url": "https://www.linkedin.com/company/278038/",
+            "from_date": "Jun 2008",
+            "to_date": "Jul 2008",
+            "duration": "2 mos",
+            "location": "Greater Delhi Area",
+            "description": null
+          },
+          {
+            "position_title": "Intern",
+            "institution_name": "Wipro Technologies",
+            "linkedin_url": "https://www.linkedin.com/company/1318/",
+            "from_date": "Jan 2008",
+            "to_date": "Jun 2008",
+            "duration": "6 mos",
+            "location": "Gurgaon, India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Indian Institute of Management, Lucknow",
+            "degree": "Doctoral Program, Management Information Systems, General",
+            "linkedin_url": "https://www.linkedin.com/school/157275/",
+            "from_date": "2013",
+            "to_date": "2018",
+            "description": null
+          },
+          {
+            "institution_name": "Punjab Engineering College",
+            "degree": "B.E., Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/294782/",
+            "from_date": "2005",
+            "to_date": "2009",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 50.0,
+        "title_score": 25.0,
+        "required_skills_score": 0.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 4.7,
+        "reasons": [
+          "Required skills: 0/10",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~4.7 yrs (target: 1.0+ yrs)",
+          "Location (Greater Ahmedabad Area) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 12,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/nishtha-mistry-3287091b5",
+        "name": "Nishtha Mistry",
+        "headline": "Pursuing Master’s in AI & Data Science from Ahmedabad University",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "To work in an organization where I can fully utilize my skills & make a significant contribution to the success of employer and at the same time my individual growth. - Good Communication, Technical  knowledge(Hands on Experience) and Interpersonal skill with strong ability for achieving goals and objectives",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/nishtha-mistry-3287091b5/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Junior Software Engineer",
+            "institution_name": "Atharva System · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/3806374/",
+            "from_date": "Jul 2023",
+            "to_date": "Dec 2024",
+            "duration": "1 yr 6 mos",
+            "location": "Ahmedabad, Gujarat, India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Ahmedabad University",
+            "degree": "Master of Technology - MTech, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/1304758/",
+            "from_date": "Jul 2025",
+            "to_date": "Jul 2027",
+            "description": null
+          },
+          {
+            "institution_name": "Dharmsinh Desai University",
+            "degree": "Bachelor of Technology - BTech, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/1529662/",
+            "from_date": "Aug 2020",
+            "to_date": "Apr 2023",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 50.0,
+        "title_score": 25.0,
+        "required_skills_score": 0.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 1.5,
+        "reasons": [
+          "Required skills: 0/10",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~1.5 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 13,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/prabhatrai11",
+        "name": "Prabhat Kumar Rai",
+        "headline": "AI Engineer || AI Automation Engineer || Forward Deployed Engineer",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": null,
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/prabhatrai11/",
+            "label": null
+          },
+          {
+            "type": "birthday",
+            "value": "September 11",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Data Scientist",
+            "institution_name": "Stealth Startup · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/18583501/",
+            "from_date": "Aug 2024",
+            "to_date": "May 2025",
+            "duration": "10 mos",
+            "location": "Noida, Uttar Pradesh, India · Hybrid",
+            "description": null
+          },
+          {
+            "position_title": "Research Analyst",
+            "institution_name": "Times Internet · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/3963/",
+            "from_date": "Feb 2024",
+            "to_date": "Aug 2024",
+            "duration": "7 mos",
+            "location": "Noida, Uttar Pradesh, India · On-site",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Dr. A.P.J. Abdul Kalam Technical University",
+            "degree": "Bachelor of Technology - BTech, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/69456783/",
+            "from_date": "Nov 2020",
+            "to_date": "2024",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 50.0,
+        "title_score": 25.0,
+        "required_skills_score": 0.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 1.4,
+        "reasons": [
+          "Required skills: 0/10",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~1.4 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 14,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/pranav-patel-1b8966237",
+        "name": "Pranav Patel",
+        "headline": "Python Django Developer | REST APIs & PostgreSQL | Full-Stack Applications | AI Agents & AI Platforms | Ahmedabad",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "I'm a Python & Django developer passionate about building production-ready backend systems and full-stack web applications that solve real problems.\n\nWhat I Build: Scalable APIs, seamless database architectures, and complete web applications from backend to frontend. My e-commerce platform handles real user authentication, product management, and integrated payment processing (Razorpay). My villa booking application features JWT authentication, advanced search/filtering, wishlists, and reviews — all production-deployed.\n\nMy Stack: Python · Django · Django REST Framework · React.js · PostgreSQL · REST APIs · Git · Pytest · JWT · Bootstrap\n\nBackground: I hold an MCA in Big Data & Analytics (Parul University) and co-authored a published research paper on Big Data's industry applications. \nAt Maxgen Technologies, I contributed to real backend systems, not just tutorials.\n\nCurrently: Actively looking for entry-level Backend or Full-Stack Developer roles in Ahmedabad, Gandhinagar, or Vadodara. I'm eager to contribute to innovative teams building scalable systems.\n\n🔗 Let's connect! Open to discussing backend architecture, API design, or your tech stack.\n\n\n📩 pranav742001@gmail.com | 🌐 pranav352.github.io/PranavPatel.github.io\n… more",
+        "email": "pranav742001@gmail.com",
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/pranav-patel-1b8966237/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "pranav352.github.io (Portfolio) pranav352.github.io",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "SpreadMe Digital Pvt Ltd",
+            "institution_name": "10 mos",
+            "linkedin_url": "https://www.linkedin.com/company/30231773/",
+            "from_date": "Gandhinagar, Gujarat, India",
+            "to_date": "",
+            "duration": "On-site",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "AI Developer",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/30231773/",
+            "from_date": "May 2026",
+            "to_date": "Present",
+            "duration": "8 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Python Developer Intern",
+            "institution_name": "Internship",
+            "linkedin_url": "https://www.linkedin.com/company/30231773/",
+            "from_date": "Mar 2026",
+            "to_date": "May 2026",
+            "duration": "3 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Python WebDevelopment",
+            "institution_name": "Maxgen technologies Pvt. Ltd. · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/38130973/",
+            "from_date": "Dec 2024",
+            "to_date": "Apr 2025",
+            "duration": "5 mos",
+            "location": "Ahmedabad, Gujarat, India · Remote",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Parul University",
+            "degree": "Master of Computer Applications - MCA, Big data & Analytics",
+            "linkedin_url": "https://www.linkedin.com/school/991322/",
+            "from_date": "Aug 2023",
+            "to_date": "Apr 2025",
+            "description": null
+          },
+          {
+            "institution_name": "Hemchandracharya North Gujarat University",
+            "degree": "Bachelor Of Computer Application-BCA",
+            "linkedin_url": "https://www.linkedin.com/school/15249282/",
+            "from_date": "Jan 2019",
+            "to_date": "Apr 2022",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 44.5,
+        "title_score": 12.5,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "PostgreSQL"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 2.2,
+        "reasons": [
+          "Required skills: 2/10 (Python, PostgreSQL)",
+          "Missing required: SQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~2.2 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 15,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/dhruv-hingu-4b56a7227",
+        "name": "Dhruv Hingu",
+        "headline": "Data Engineer @IQM || Ex SDE Intern @RestoSoft  || AI-ML and Ex Social Media Head @ACM SC || Alumni @Ahmedabad University ||",
+        "location": "Gandhinagar, Gujarat, India",
+        "about": ".",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/dhruv-hingu-4b56a7227/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "IQM Corporation",
+            "institution_name": "2 yrs",
+            "linkedin_url": "https://www.linkedin.com/company/10274942/",
+            "from_date": "Ahmedabad, Gujarat, India",
+            "to_date": "",
+            "duration": "On-site",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Data Engineer",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/10274942/",
+            "from_date": "Jul 2025",
+            "to_date": "Present",
+            "duration": "1 yr 6 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Data Intern",
+            "institution_name": "Internship",
+            "linkedin_url": "https://www.linkedin.com/company/10274942/",
+            "from_date": "Jan 2025",
+            "to_date": "Jun 2025",
+            "duration": "6 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "ACM Student Chapter, Ahmedabad University",
+            "institution_name": "1 yr 1 mo",
+            "linkedin_url": "https://www.linkedin.com/company/101405889/",
+            "from_date": "Ahmedabad, Gujarat, India",
+            "to_date": "",
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "AI and ML Team",
+            "institution_name": "Dec 2023 - Sep 2024 · 10 mos",
+            "linkedin_url": "https://www.linkedin.com/company/101405889/",
+            "from_date": "On",
+            "to_date": "site",
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Social Media Manager",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/101405889/",
+            "from_date": "Sep 2023",
+            "to_date": "Sep 2024",
+            "duration": "1 yr 1 mo",
+            "location": "Hybrid",
+            "description": null
+          },
+          {
+            "position_title": "Software Developer",
+            "institution_name": "eresto · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/90474738/",
+            "from_date": "May 2024",
+            "to_date": "Aug 2024",
+            "duration": "4 mos",
+            "location": "Ahmedabad, Gujarat, India · Hybrid",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Ahmedabad University",
+            "degree": "Bachelor of Technology - BTech, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/1304758/",
+            "from_date": "Oct 2021",
+            "to_date": "May 2025",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 43.5,
+        "title_score": 25.0,
+        "required_skills_score": 3.5,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 6.2,
+        "reasons": [
+          "Required skills: 1/10 (Machine Learning)",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~6.2 yrs (target: 1.0+ yrs)",
+          "Location (Gandhinagar, Gujarat, India) differs target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/dhruvilprajapati1010",
+        "name": "Dhruvil Prajapati",
+        "headline": "Aspiring Software Engineer || Information Technology Student || Full-Stack Development || Python || AI & Machine Learning || Data Science Enthusiast",
+        "location": "Greater Ahmedabad Area",
+        "about": "I am an aspiring IT professional pursuing a Bachelor's degree in Information Technology at SAL College of Engineering, Ahmedabad.\n\nI have a strong interest in software development, full-stack development, artificial intelligence, machine learning, and data science. I enjoy exploring emerging technologies, solving technical problems, and building practical solutions through programming and project-based learning.\n\nThrough academic projects and hands-on experience, I have been developing my technical knowledge, analytical thinking, and problem-solving skills.\n\nAreas of Interest:\n\n- Software Engineering & Full-Stack Development\n- Python Programming\n- Artificial Intelligence & Machine Learning\n- Data Science & Data Analytics\n- Web Development\n\nI am continuously working on improving my technical skills, exploring new technologies, and gaining practical industry experience.\n\nOpen to: Internship opportunities, entry-level roles, technical collaborations, and learning opportunities in the IT industry.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/dhruvilprajapati1010/",
+            "label": null
+          }
+        ],
+        "experiences": [],
+        "educations": [
+          {
+            "institution_name": "SAL COLLEGE OF ENGINEERING (113)",
+            "degree": "Bachelor of Technology - BTech, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/15113783/",
+            "from_date": "Jul 2023",
+            "to_date": "Aug 2027",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 42.0,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 0.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.0,
+        "reasons": [
+          "Required skills: 2/10 (Python, Machine Learning)",
+          "Missing required: SQL, PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.0 yrs (target: 1.0+ yrs)",
+          "Location (Greater Ahmedabad Area) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 17,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/aniketkejriwal",
+        "name": "Aniket Kejriwal",
+        "headline": "MBA Candidate at IIM Ahmedabad | Ex-PwC | AI, Strategy & Analytics",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "I’ve worked at the intersection of data and strategy, helping Fortune 500 clients solve complex business problems through structured problem-solving, analytics, and data-driven decision-making.\n\nOver 5.5 years across consulting and analytics roles, I’ve led cross-functional teams, worked closely with senior stakeholders, and delivered solutions spanning predictive analytics, business intelligence, data engineering, and GenAI. My work has contributed to ~$2M in measurable cost savings, improved operational efficiency, and enabled faster, more informed decision-making.\n\nI enjoy working on ambiguous problems where the answer isn’t immediately obvious—breaking them down, finding the right data and insights, and translating them into practical business actions. I’ve also had the opportunity to lead teams and own engagements end-to-end, from problem definition and solution design to stakeholder alignment and implementation.\n\nI’m currently pursuing the one-year MBA (PGPX) at IIM Ahmedabad and am focused on transitioning into management consulting, with a particular interest in strategy, transformation, and data-driven decision-making.\n\nOutside of work, I love travelling and exploring new places and local cultures. I’m also an amateur guitarist and enjoy reading and discovering new music.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [],
+        "experiences": [
+          {
+            "position_title": "Quantzig",
+            "institution_name": "Full-time · 2 yrs 5 mos",
+            "linkedin_url": "https://www.linkedin.com/company/10086048/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Senior Analytics Consultant",
+            "institution_name": "Jan 2025 - Apr 2026 · 1 yr 4 mos",
+            "linkedin_url": "https://www.linkedin.com/company/10086048/",
+            "from_date": "Bengaluru, Karnataka, India",
+            "to_date": "",
+            "duration": "Remote",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Analytics Consultant",
+            "institution_name": "Dec 2023 - Jan 2025 · 1 yr 2 mos",
+            "linkedin_url": "https://www.linkedin.com/company/10086048/",
+            "from_date": "India",
+            "to_date": "",
+            "duration": "Hybrid",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Business Intelligence Engineer",
+            "institution_name": "Element Technologies Inc · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/142672/",
+            "from_date": "Dec 2022",
+            "to_date": "Dec 2023",
+            "duration": "1 yr 1 mo",
+            "location": "Bengaluru, Karnataka, India",
+            "description": null
+          },
+          {
+            "position_title": "Technology Consultant",
+            "institution_name": "PwC India · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/1092713/",
+            "from_date": "Sep 2020",
+            "to_date": "Dec 2022",
+            "duration": "2 yrs 4 mos",
+            "location": "Kolkata, West Bengal, India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Indian Institute of Management Ahmedabad",
+            "degree": "Master of Business Administration",
+            "linkedin_url": "https://www.linkedin.com/school/157272/",
+            "from_date": "Apr 2026",
+            "to_date": "Mar 2027",
+            "description": null
+          },
+          {
+            "institution_name": "Indian Institute of Engineering Science and Technology (IIEST), Shibpur",
+            "degree": "Bachelor's degree, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/18282907/",
+            "from_date": "2016",
+            "to_date": "2020",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 37.5,
+        "title_score": 12.5,
+        "required_skills_score": 0.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 5.9,
+        "reasons": [
+          "Required skills: 0/10",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~5.9 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 18,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/saumyashah18",
+        "name": "Saumya Shah",
+        "headline": "Computer Science Student @ Ahmedabad University | AI & Data Science Enthusiast | Aspiring Data Scientist",
+        "location": "Rhein-Neckar Metropolitan Region",
+        "about": "Hello there, and welcome!\n\n\"The only source of knowledge is experience.\" by Albert Einstein.\n\nI'm Saumya Shah, a fourth year Computer Science student, an enthusiast driven by a deep-seated passion for technology, an unyielding pursuit of excellence, and always wanting to gain experience in every field. Through the practical application of my theoretical knowledge, I aspire to delve into real-world challenges and emerge as a skilled professional and a creative problem solver. My journey in Computer Science is not just about mastering concepts but about embracing the journey of continuous learning and growth.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/saumyashah18/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "SoHo Dragon",
+            "institution_name": "3 mos",
+            "linkedin_url": "https://www.linkedin.com/company/9502278/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer Intern",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/9502278/",
+            "from_date": "Jun 2025",
+            "to_date": "Aug 2025",
+            "duration": "3 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Web Developer",
+            "institution_name": "Jun 2025 - Aug 2025 · 3 mos",
+            "linkedin_url": "https://www.linkedin.com/company/9502278/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Intern",
+            "institution_name": "Tuvoc Technologies Pvt Ltd · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/18240180/",
+            "from_date": "May 2024",
+            "to_date": "Jul 2024",
+            "duration": "3 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Ahmedabad University",
+            "degree": "Bachelor of Science - BS, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/1304758/",
+            "from_date": "Aug 2022",
+            "to_date": "Aug 2026",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 37.0,
+        "title_score": 25.0,
+        "required_skills_score": 0.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 12.0,
+        "location_score": 0.0,
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.8,
+        "reasons": [
+          "Required skills: 0/10",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.8 yrs (target: 1.0+ yrs)",
+          "Location (Rhein-Neckar Metropolitan Region) differs target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 19,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/shubham-chauhan1011",
+        "name": "Shubham Chauhan",
+        "headline": "Pursuing B.Tech in Computer Science and Engineering at Indus University, Ahmedabad | Aspiring Data Analyst | AI/ML Engineer | Python | SQL | Machine Learning | Software Development",
+        "location": "India",
+        "about": "Engineering student passionate about technology and problem-solving. I enjoy learning new skills, working on projects, and growing through practical experience.",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/shubham-chauhan1011/",
+            "label": null
+          }
+        ],
+        "experiences": [],
+        "educations": [
+          {
+            "institution_name": "Indus University Ahmedabad",
+            "degree": "Bachelor of Technology - BTech, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/13424497/",
+            "from_date": "Jan 2023",
+            "to_date": "Jun 2027",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 35.5,
+        "title_score": 25.0,
+        "required_skills_score": 10.5,
+        "preferred_skills_score": 0.0,
+        "experience_score": 0.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.0,
+        "reasons": [
+          "Required skills: 3/10 (Python, SQL, Machine Learning)",
+          "Missing required: PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.0 yrs (target: 1.0+ yrs)",
+          "Location (India) differs target 'Ahmedabad'"
+        ]
+      }
+    },
+    {
+      "rank": 20,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/urmilbhavsar",
+        "name": "Urmil Bhavsar",
+        "headline": "AI-Native Full Stack Developer | React.js, Angular, Node.js & NestJS | AI Integration & Agentic AI | Microservices & Backend Architecture | GDG Ahmedabad Crew Member",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "My IDE won't be the only place I'll be spending time this December!\n\nI'll be at GDG DevFest Ahmedabad 2026, joining the Speaker Buddy Team.\n\nExpecting great tech conversations, interesting people, fresh perspectives and plenty of networking.\n\nSo, if you spot me at the event, feel free to say hi. Developers don't have to communicate only through GitHub commits!\n\nLet's meet: https://lnkd.in/d2F55wEn\n\nHaven't registered yet? There's still time to be part of the experience. Get your tickets here: https://lnkd.in/djr3Hii5\n\n#DevFestAhmedabad #DevFestAhm #DevFest2026 #GDGAhmedabad #GoogleDevelopers #GoogleDeveloperGroups #Ahmedabad #AhmedabadTech #AhmedabadDevelopers #AhmedabadEvents #GujaratTech #GujaratDevelopers #IndianDevelopers #DeveloperCommunity #TechCommunity #SoftwareEngineering #FullStackDevelopment #ArtificialIntelligence #AICommunity #TechNetworking\n… more",
+        "email": "urmilwork1@gmail.com",
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/urmilbhavsar/",
+            "label": null
+          },
+          {
+            "type": "email",
+            "value": "urmilwork1@gmail.com",
+            "label": null
+          }
+        ],
+        "experiences": [],
+        "educations": [
+          {
+            "institution_name": "Government Engineering College, Modasa",
+            "degree": "Bachelor of Engineering, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/15110566/",
+            "from_date": "Jul 2019",
+            "to_date": "Jun 2024",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 22.5,
+        "title_score": 12.5,
+        "required_skills_score": 0.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 0.0,
+        "location_score": 10.0,
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.0,
+        "reasons": [
+          "Required skills: 0/10",
+          "Missing required: Python, SQL, PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.0 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) matches target 'Ahmedabad'"
+        ]
+      }
+    }
+  ]
+}

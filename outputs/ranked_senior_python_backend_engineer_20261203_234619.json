@@ -1,0 +1,423 @@
+{
+  "job_requirements": {
+    "role": "Senior Python Backend Engineer",
+    "raw_jd": "Role: Senior Python Backend Engineer\n\nWe are looking for a Backend Engineer with 3+ years of experience building scalable APIs and data pipelines.\n\nRequirements:\n- Strong proficiency in Python, FastAPI or Django, and PostgreSQL\n- Experience designing REST APIs and microservices\n- Hands-on experience with Docker and AWS\n- Familiarity with Redis or Kafka\n\nNice to have:\n- Experience with Kubernetes and Terraform\n- Exposure to Playwright or LLM workflows",
+    "location": "Bengaluru",
+    "required_skills": [
+      "Python",
+      "PostgreSQL",
+      "Redis",
+      "Django",
+      "FastAPI",
+      "REST API",
+      "Microservices",
+      "Docker",
+      "AWS",
+      "Kafka"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "Terraform",
+      "LLM",
+      "Playwright"
+    ],
+    "title_keywords": [
+      "senior",
+      "python",
+      "backend",
+      "engineer"
+    ],
+    "min_years_experience": 3.0,
+    "search_queries": [
+      "Senior Python Backend Engineer Python PostgreSQL Bengaluru",
+      "Senior Python Backend Engineer Bengaluru",
+      "Python Backend Engineer Python PostgreSQL Bengaluru",
+      "Senior Python Backend Engineer Redis Bengaluru"
+    ]
+  },
+  "total_candidates": 3,
+  "candidates": [
+    {
+      "rank": 1,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/satyajitsjs",
+        "name": "Satyajit Sahoo",
+        "headline": "Senior Python Backend Engineer | Django, DRF, FastAPI, Microservices | AI/LLM Applications | Docker, Kubernetes, Azure DevOps",
+        "location": "Bengaluru, Karnataka, India",
+        "about": "Backend-focused Software Engineer with 4+ years of experience building scalable, secure and production-ready applications using Python, Django, Django REST Framework and FastAPI.\nI currently work as an Assistant Manager at Landmark Group, where I contribute to AI/LLM-enabled enterprise applications, backend services, microservices and cloud-integrated workflows. Previously, as a Software Engineer at Infosys, I delivered web applications, REST APIs, IoT platforms and enterprise systems.\nMy core strengths include:\n• Python, Django, DRF and FastAPI\n• REST API design, microservices and system design\n• Celery, Redis, PostgreSQL and MongoDB optimization\n• Docker, Kubernetes, Azure DevOps and CI/CD\n• Authentication, OAuth2, JWT, Keycloak and RBAC\n• Generative AI, agentic AI and machine-learning integration\nI enjoy solving backend performance problems, designing reliable APIs, mentoring developers and owning features from requirements through production deployment.\nOpen to Senior Python Backend Engineer, Django Developer, FastAPI Developer, Backend/AI Engineer and Senior Software Engineer opportunities in Bengaluru or remote.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/satyajitsjs/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "satyajit.tech (Portfolio) satyajit.tech",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Assistant Manager",
+            "institution_name": "Landmark Group · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/26500/",
+            "from_date": "Nov 2025",
+            "to_date": "Present",
+            "duration": "1 yr 2 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer",
+            "institution_name": "Infosys · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/1283/",
+            "from_date": "Aug 2022",
+            "to_date": "Nov 2025",
+            "duration": "3 yrs 4 mos",
+            "location": "Bengaluru, Karnataka, India · On-site",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "BIIT- Bhubaneswar Institute of Industrial Technology",
+            "degree": "B.Tech(pcpr)",
+            "linkedin_url": "https://www.linkedin.com/school/15110394/",
+            "from_date": null,
+            "to_date": null,
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 85.5,
+        "title_score": 25.0,
+        "required_skills_score": 28.0,
+        "preferred_skills_score": 7.5,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "Redis",
+          "Django",
+          "FastAPI",
+          "REST API",
+          "Microservices",
+          "Docker"
+        ],
+        "missing_required_skills": [
+          "AWS",
+          "Kafka"
+        ],
+        "matched_preferred_skills": [
+          "Kubernetes",
+          "LLM"
+        ],
+        "estimated_years_experience": 4.5,
+        "reasons": [
+          "Required skills: 8/10 (Python, PostgreSQL, Redis, Django, FastAPI, REST API, Microservices, Docker)",
+          "Missing required: AWS, Kafka",
+          "Preferred skills matched: Kubernetes, LLM",
+          "Experience: ~4.5 yrs (target: 3.0+ yrs)",
+          "Location (Bengaluru, Karnataka, India) matches target 'Bengaluru'"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/ashutosh-amrutkar-0b15b5169",
+        "name": "Ashutosh Amrutkar",
+        "headline": "Senior Software Engineer at Oracle | Ex-PayPal",
+        "location": "Bengaluru, Karnataka, India",
+        "about": "Software Engineer with a 5+ year track record of successfully delivering highly efficient, scalable, and maintainable large-scale backend services using Java, Spring Boot, and Python, using microservices AI native architecture prioritizing both user experience and business needs. My technical expertise includes:\n\n- Comprehensive lifecycle management: Requirement analysis, design, architecture, coding, testing, deployment, observability, maintenance, and post-production support\n- Microservice development using Domain-Driven Design principles\n- Application security using OAuth 2.0\n- Deployment using Docker, AWS Elastic Container Service (ECS), and Fargate\n- Proficiency in database technologies: PostgreSQL, MongoDB, DynamoDB, and Redis\n- AWS Certified Cloud Practitioner\n\nI am passionate about technology and learning new things, always eager to take on new challenges and opportunities. I value teamwork, collaboration, and feedback, and I strive to deliver high-quality products that meet the needs and expectations of the users and business as well.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": false,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/ashutosh-amrutkar-0b15b5169/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "github.com (Other) github.com",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Senior Member of Technical Staff",
+            "institution_name": "Oracle · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/1028/",
+            "from_date": "Apr 2025",
+            "to_date": "Present",
+            "duration": "1 yr 9 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "PayPal",
+            "institution_name": "Full-time · 3 yrs 9 mos",
+            "linkedin_url": "https://www.linkedin.com/company/1482/",
+            "from_date": "Bengaluru, Karnataka, India",
+            "to_date": "",
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer 2",
+            "institution_name": "Feb 2024 - Apr 2025 · 1 yr 3 mos",
+            "linkedin_url": "https://www.linkedin.com/company/1482/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer 1",
+            "institution_name": "Aug 2021 - Feb 2024 · 2 yrs 7 mos",
+            "linkedin_url": "https://www.linkedin.com/company/1482/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Associate Software Engineer",
+            "institution_name": "FIS · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/3128/",
+            "from_date": "Nov 2020",
+            "to_date": "Aug 2021",
+            "duration": "10 mos",
+            "location": "Pune Division, Maharashtra, India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Programming Pathshala",
+            "degree": "Data Structures, Algorithms, System Design",
+            "linkedin_url": "https://www.linkedin.com/school/18676419/",
+            "from_date": "2020",
+            "to_date": "2020",
+            "description": null
+          },
+          {
+            "institution_name": "Marathwada Mitra Mandal's College of Engineering Pune 52",
+            "degree": "Bachelor of Engineering - BE, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/15128093/",
+            "from_date": "2016",
+            "to_date": "2020",
+            "description": null
+          },
+          {
+            "institution_name": "Yeshwant Mahavidyalaya, Nanded",
+            "degree": "Senior Secondary School",
+            "linkedin_url": "https://www.linkedin.com/school/15130070/",
+            "from_date": "2015",
+            "to_date": "2016",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 58.5,
+        "title_score": 12.5,
+        "required_skills_score": 21.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "Redis",
+          "Microservices",
+          "Docker",
+          "AWS"
+        ],
+        "missing_required_skills": [
+          "Django",
+          "FastAPI",
+          "REST API",
+          "Kafka"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 6.4,
+        "reasons": [
+          "Required skills: 6/10 (Python, PostgreSQL, Redis, Microservices, Docker, AWS)",
+          "Missing required: Django, FastAPI, REST API, Kafka",
+          "Experience: ~6.4 yrs (target: 3.0+ yrs)",
+          "Location (Bengaluru, Karnataka, India) matches target 'Bengaluru'"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/satbir-singh-ghai",
+        "name": "Satbir Singh",
+        "headline": "Senior Software Engineer | Backend & Distributed Systems | System Design | AI/ML & GenAI | Ex-Microsoft",
+        "location": "Bengaluru, Karnataka, India",
+        "about": "I build backend and full-stack systems that scale reliably under real-world complexity.\nI’m a Senior Software Engineer with experience designing distributed systems, microservices, data platforms and cloud-native services across Agoda, Microsoft and Exxat.\nAt Agoda, I architected and shipped a bulk-processing platform using Java, Kotlin, Spring Boot, PostgreSQL, GraphQL and Kubernetes. The platform supports multi-pod processing, idempotent workers, row-level validation, retry policies, progress tracking and failure recovery.\nAt Microsoft, I designed systems operating at significant scale, including a platform handling 3B+ policy evaluations per day across 500+ tenants. I improved availability to 99.9%, reduced MTTR by 60%, cut escalations by 90%, and reduced deployment latency from 3 seconds to under 1 second.\nMy core strengths include:\n• Backend architecture and distributed systems\n• Java, Kotlin, Spring Boot, C++, C# and .NET\n• PostgreSQL, SQL and NoSQL databases\n• REST and GraphQL APIs\n• Azure, AKS, Kubernetes and Docker\n• CI/CD, canary deployments and cloud migrations\n• Performance, reliability, observability and automation\nI enjoy turning ambiguous requirements into maintainable systems with clear contracts, resilient workflows and measurable operational improvements.\nI’m open to connecting with engineers, hiring managers and teams working on backend platforms, cloud infrastructure, developer tools and high-scale product systems.\n… more",
+        "email": "mistersatbirsingh@gmail.com",
+        "phone": null,
+        "open_to_work": false,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/satbir-singh-ghai/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "drive.google.com (Portfolio) drive.google.com",
+            "label": null
+          },
+          {
+            "type": "email",
+            "value": "mistersatbirsingh@gmail.com",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Senior Software Engineer",
+            "institution_name": "Agoda · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/66719/",
+            "from_date": "Mar 2026",
+            "to_date": "Present",
+            "duration": "10 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Microsoft",
+            "institution_name": "Full-time · 4 yrs 1 mo",
+            "linkedin_url": "https://www.linkedin.com/company/1035/",
+            "from_date": "Hyderabad, Telangana, India",
+            "to_date": "",
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer - IC3",
+            "institution_name": "Jul 2024 - Mar 2026 · 1 yr 9 mos",
+            "linkedin_url": "https://www.linkedin.com/company/1035/",
+            "from_date": "Hybrid",
+            "to_date": "",
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer - IC2",
+            "institution_name": "Mar 2022 - Jul 2024 · 2 yrs 5 mos",
+            "linkedin_url": "https://www.linkedin.com/company/1035/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Exxat",
+            "institution_name": "1 yr 3 mos",
+            "linkedin_url": "https://www.linkedin.com/company/2045409/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/2045409/",
+            "from_date": "Jun 2021",
+            "to_date": "Mar 2022",
+            "duration": "10 mos",
+            "location": "Pune Division, Maharashtra, India",
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer Intern",
+            "institution_name": "Jan 2021 - May 2021 · 5 mos",
+            "linkedin_url": "https://www.linkedin.com/company/2045409/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Associate Tech, Student Executive Council",
+            "institution_name": "DA-IICT Center for Entrepreneurship and Incubation (DCEI) · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/13672708/",
+            "from_date": "Jan 2019",
+            "to_date": "Jun 2019",
+            "duration": "6 mos",
+            "location": "India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Dhirubhai Ambani University",
+            "degree": "Bachelor of Technology - BTech, Information and Communication Technology",
+            "linkedin_url": "https://www.linkedin.com/school/15134747/",
+            "from_date": "2017",
+            "to_date": "2021",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 58.1,
+        "title_score": 18.8,
+        "required_skills_score": 10.5,
+        "preferred_skills_score": 3.8,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "PostgreSQL",
+          "Microservices",
+          "Docker"
+        ],
+        "missing_required_skills": [
+          "Python",
+          "Redis",
+          "Django",
+          "FastAPI",
+          "REST API",
+          "AWS",
+          "Kafka"
+        ],
+        "matched_preferred_skills": [
+          "Kubernetes"
+        ],
+        "estimated_years_experience": 6.8,
+        "reasons": [
+          "Required skills: 3/10 (PostgreSQL, Microservices, Docker)",
+          "Missing required: Python, Redis, Django, FastAPI, REST API, AWS, Kafka",
+          "Preferred skills matched: Kubernetes",
+          "Experience: ~6.8 yrs (target: 3.0+ yrs)",
+          "Location (Bengaluru, Karnataka, India) matches target 'Bengaluru'"
+        ]
+      }
+    }
+  ]
+}

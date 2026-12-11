@@ -1,0 +1,2039 @@
+{
+  "job_requirements": {
+    "role": "AI Engineer",
+    "raw_jd": "Role: AI Engineer\nLocation: Vadodara\n\nWe are looking for an AI Engineer with more than 1 year of experience building and deploying generative AI and machine learning applications.\n\nRequirements:\n- Strong proficiency in Python and FastAPI\n- Hands-on experience with LLM workflows, RAG pipelines, and NLP\n- Solid foundation in Machine Learning and PyTorch\n- Experience working with SQL, PostgreSQL, and Docker\n\nNice to have:\n- Familiarity with AWS or GCP\n- Exposure to Kubernetes and TensorFlow",
+    "location": "Vadodara",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "FastAPI",
+      "Docker",
+      "Machine Learning",
+      "NLP",
+      "LLM",
+      "RAG",
+      "PyTorch"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "TensorFlow"
+    ],
+    "title_keywords": [
+      "ai",
+      "engineer"
+    ],
+    "min_years_experience": 1.0,
+    "search_queries": [
+      "AI Engineer Python SQL Vadodara",
+      "AI Engineer Vadodara",
+      "AI Engineer PostgreSQL Vadodara"
+    ]
+  },
+  "total_candidates": 20,
+  "candidates": [
+    {
+      "rank": 1,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/aashii-vidyarthi-46321b372",
+        "name": "Aashii Vidyarthi",
+        "headline": "AI/ML Engineer | Data Analyst | Built ML Systems (RAG, CNN, Forecasting) | Python, SQL, FastAPI",
+        "location": "Greater Vadodara Area",
+        "about": "Computer Science student focused on building real-world AI/ML and data-driven systems.\nI have hands-on experience developing machine learning models, analytics platforms, and production-ready APIs using Python, SQL, FastAPI, AWS, and .NET.\n\nKey areas of work include:\n• Machine Learning (CNN, LightGBM, NLP, RAG Systems)\n• Data Analytics Dashboards & KPI Frameworks\n• FastAPI-based REST APIs and Cloud Deployment\n\nKey achievements:\n• Built a crop disease detection system achieving 90%+ accuracy\n• Developed a RAG-based AI assistant for document question answering\n• Designed analytics platforms for financial and business insights\n• Completed 5 internships across AI/ML, Data Analytics, and Software Development\n\nI am particularly interested in solving real-world problems using data and AI — not just building models, but deploying scalable solutions in production.\n\nCurrently seeking opportunities in:\nAI/ML | Data Science | Data Analytics\nLet’s connect and collaborate.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/aashii-vidyarthi-46321b372/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "NI3SYS",
+            "institution_name": "9 mos",
+            "linkedin_url": "https://www.linkedin.com/company/110188744/",
+            "from_date": "Mumbai, Maharashtra, India",
+            "to_date": "",
+            "duration": "On-site",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Developer",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/110188744/",
+            "from_date": "Sep 2026",
+            "to_date": "Present",
+            "duration": "4 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Associate Software Devepoler",
+            "institution_name": "Internship",
+            "linkedin_url": "https://www.linkedin.com/company/110188744/",
+            "from_date": "Apr 2026",
+            "to_date": "Aug 2026",
+            "duration": "5 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Research Intern",
+            "institution_name": "Linkific · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/82159452/",
+            "from_date": "Jan 2026",
+            "to_date": "Apr 2026",
+            "duration": "4 mos",
+            "location": "Hybrid",
+            "description": null
+          },
+          {
+            "position_title": "Artificial Intelligence and Machine Learning Intern",
+            "institution_name": "UnlockDiscounts · Part-time",
+            "linkedin_url": "https://www.linkedin.com/company/103346521/",
+            "from_date": "Dec 2025",
+            "to_date": "Mar 2026",
+            "duration": "4 mos",
+            "location": "Bengaluru, Karnataka, India · Hybrid",
+            "description": null
+          },
+          {
+            "position_title": "Artificial Intelligence Intern",
+            "institution_name": "Zenithindia · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/106751874/",
+            "from_date": "Jan 2026",
+            "to_date": "Feb 2026",
+            "duration": "2 mos",
+            "location": "Vapi, Gujarat, India · Remote",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Parul University, Vadodara",
+            "degree": "Bachelor of Technology - BTech, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/7807679/",
+            "from_date": "2022",
+            "to_date": "2026",
+            "description": null
+          },
+          {
+            "institution_name": "St. Xavier's High School - India",
+            "degree": "PCM",
+            "linkedin_url": "https://www.linkedin.com/school/7811443/",
+            "from_date": "Jun 2020",
+            "to_date": "Jun 2022",
+            "description": null
+          },
+          {
+            "institution_name": "St. Xavier's High School - India",
+            "degree": "PCM",
+            "linkedin_url": "https://www.linkedin.com/school/7811443/",
+            "from_date": "Jun 2019",
+            "to_date": "Jun 2020",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 74.8,
+        "title_score": 25.0,
+        "required_skills_score": 21.0,
+        "preferred_skills_score": 3.8,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "FastAPI",
+          "Machine Learning",
+          "NLP",
+          "RAG"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "Docker",
+          "LLM",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [
+          "AWS"
+        ],
+        "estimated_years_experience": 2.3,
+        "reasons": [
+          "Required skills: 6/10 (Python, SQL, FastAPI, Machine Learning, NLP, RAG)",
+          "Missing required: PostgreSQL, Docker, LLM, PyTorch",
+          "Preferred skills matched: AWS",
+          "Experience: ~2.3 yrs (target: 1.0+ yrs)",
+          "Location (Greater Vadodara Area) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/devashish-jore-82b0a2214",
+        "name": "Devashish Jore",
+        "headline": "AI/ML Engineer | LLM Systems | RAG Pipelines | SQL Agents | Prompt Engineering | Python | LangChain | FastAPI",
+        "location": "Vadodara, Gujarat, India",
+        "about": "AI/ML Engineer specialising in LLM Systems Engineering, RAG Architecture, and Intelligent Automation. I build production-grade AI systems that solve real business problems — not just proof-of-concept demos.\n \nFrom conversational SQL agents and HR automation systems to AI-powered content pipelines and real-time voice assistants — I turn complex data and language models into workflows that actually deliver.\n \nCore expertise: 🔹 LLM Engineering · Prompt Engineering · RAG Pipelines · SQL Agents 🔹 Python · FastAPI · LangChain · Qdrant · Claude API 🔹 Vector Databases · Workflow Automation · N8N · REST APIs 🔹 Real-Time AI · WebRTC · Whisper STT · FastAPI Async\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [],
+        "experiences": [
+          {
+            "position_title": "Jr. AI-ML Engineer",
+            "institution_name": "Logical Wings Infoweb Private Limited | Enterprise Software Development · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/7804312/",
+            "from_date": "Jun 2025",
+            "to_date": "Present",
+            "duration": "1 yr 7 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Web Developer",
+            "institution_name": "MaMo TechnoLabs LLP | A CMMI Level 3 Company | Web| App Development | IT Consulting · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/3544671/",
+            "from_date": "Dec 2024",
+            "to_date": "Mar 2025",
+            "duration": "4 mos",
+            "location": "Vadodara, Gujarat, India · Hybrid",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Parul University, Vadodara",
+            "degree": "Bachelor of Technology - BTech, Computer Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/7807679/",
+            "from_date": "Sep 2021",
+            "to_date": "May 2025",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 71.0,
+        "title_score": 25.0,
+        "required_skills_score": 21.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "FastAPI",
+          "Machine Learning",
+          "LLM",
+          "RAG"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "Docker",
+          "NLP",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 1.9,
+        "reasons": [
+          "Required skills: 6/10 (Python, SQL, FastAPI, Machine Learning, LLM, RAG)",
+          "Missing required: PostgreSQL, Docker, NLP, PyTorch",
+          "Experience: ~1.9 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/pranjal0910",
+        "name": "Pranjal Mishra",
+        "headline": "AI/ML Engineer | Python Developer | Generative AI, LLMs & RAG | FastAPI, REST APIs & SQL | Data Science & Analytics",
+        "location": "Bengaluru, Karnataka, India",
+        "about": "Machine Learning Engineer passionate about building production-grade AI systems that solve real business problems through scalable RAG pipelines, recommendation engines, and NLP agents. Currently at CDT Software in Vadodara, specializing in Python, FastAPI microservices, pgvector vector search, and open-source LLMs like Ollama DeepSeek v2—delivering sub-500ms inference for enterprise chatbots and order-processing tools.\n​\nExpertise spans end-to-end ML: from feature engineering and sparse-matrix collaborative filtering to LightGBM time-series forecasting and fuzzy matching for noisy Hinglish queries (95% accuracy on 26K+ catalogs). Strong in deploying low-latency services with Docker, Redis caching, and SQLAlchemy ORM, optimized for cost (100% API savings) and performance (3x faster inference).\n​\nActively pursuing Azure AI Engineer certification, with OCI Data Science & Generative AI credentials. Open to collaborative roles in GenAI, cloud ML deployment, and high-throughput AI systems in Ahmedabad or Vadodara—let's connect to build the next generation of intelligent applications!\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/pranjal0910/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "data-viz-portfolio-22.preview.emergentagent.com (Portfolio) data-viz-portfolio-22.preview.emergentagent.com gist.github.com (Other) gist.github.com",
+            "label": null
+          },
+          {
+            "type": "birthday",
+            "value": "October 9",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Data Scientist",
+            "institution_name": "Xtage · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/3129654/",
+            "from_date": "Jun 2026",
+            "to_date": "Present",
+            "duration": "7 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Associate Data Scientist",
+            "institution_name": "CDT Software and Support Services · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/103367544/",
+            "from_date": "May 2025",
+            "to_date": "May 2026",
+            "duration": "1 yr 1 mo",
+            "location": "Vadodara, Gujarat, India · On-site",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Parul University",
+            "degree": "Bachelor of Technology - BTech, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/991322/",
+            "from_date": "Jul 2021",
+            "to_date": "Sep 2025",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 68.0,
+        "title_score": 25.0,
+        "required_skills_score": 28.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 1.7,
+        "reasons": [
+          "Required skills: 8/10 (Python, SQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG)",
+          "Missing required: PostgreSQL, PyTorch",
+          "Experience: ~1.7 yrs (target: 1.0+ yrs)",
+          "Location (Bengaluru, Karnataka, India) differs target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/mumu-saha-89ba48146",
+        "name": "Mumu Saha",
+        "headline": "Machine Learning Engineer | AI/ML | Python | Data Engineering | AWS | SQL | Generative AI",
+        "location": "Vadodara, Gujarat, India",
+        "about": "Software Engineer and AI/ML-focused technology professional with experience spanning enterprise software development, full-stack engineering, data analytics, cloud technologies, machine learning, and technical education.\n \nI began my engineering career working on enterprise applications for global clients across the utility, telecommunications, and healthcare domains, developing strong experience in production support, debugging, database analysis, batch processing, and enterprise systems.\n \nAt IBM, I worked with technologies including COBOL, JCL, DB2, CICS, SQL, UNIX/AIX and Splunk. My responsibilities included production incident investigation, root-cause analysis, database validation, batch processing, deployment support, defect management, and collaboration with cross-functional teams in Agile environments. I also contributed to Splunk dashboards and visualization solutions for healthcare data.  \n \nMy subsequent experience expanded into full-stack development and engineering education, working with technologies such as HTML, CSS, JavaScript, React.js, Node.js, Redux, Bootstrap, MongoDB and DevOps practices. I have also mentored engineering students in algorithms, data structures, software projects, system design, code reviews and technical interview preparation. \n \nI hold a Master's degree in Big Data Analytics from Sheffield Hallam University and a B.Tech in Computer Science and Engineering from University of Engineering & Management, Jaipur. \n \nI am currently strengthening my expertise in Artificial Intelligence, Machine Learning, Data Engineering, Generative AI and Cloud Computing, with an interest in building practical, scalable technology solutions.\n \nTechnical focus: Python • Java • SQL • Machine Learning • Artificial Intelligence • Data Engineering • AWS • Cloud Computing • Full Stack Development • React.js • Node.js • REST APIs • Git • Linux/UNIX • Databases • Spark • TensorFlow • Keras • Splunk • SAS\n \nI am particularly interested in opportunities involving software engineering, AI/ML, data engineering, cloud platforms, intelligent applications and large-scale technology systems.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/mumu-saha-89ba48146/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Assistant Professor",
+            "institution_name": "Aurora Deemed  University · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/97410783/",
+            "from_date": "Aug 2025",
+            "to_date": "Jul 2026",
+            "duration": "1 yr",
+            "location": "Hyderabad, Telangana, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Assistant Coach",
+            "institution_name": "Jam Coding · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/40817563/",
+            "from_date": "Apr 2024",
+            "to_date": "Jun 2025",
+            "duration": "1 yr 3 mos",
+            "location": "Sheffield, England, United Kingdom · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Application Developer",
+            "institution_name": "IBM · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/1009/",
+            "from_date": "Jan 2021",
+            "to_date": "Dec 2023",
+            "duration": "3 yrs",
+            "location": "India · Hybrid",
+            "description": null
+          },
+          {
+            "position_title": "AI Developer",
+            "institution_name": "Cerebry · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/13630292/",
+            "from_date": "Jan 2021",
+            "to_date": "Aug 2021",
+            "duration": "8 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Machine Learning Intern",
+            "institution_name": "Rams Creative Technologies Pvt. Ltd. · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/7967633/",
+            "from_date": "Jan 2019",
+            "to_date": "Dec 2020",
+            "duration": "2 yrs",
+            "location": "Rajasthan, India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Sheffield Hallam University",
+            "degree": "Master's degree, Big Data Analytics",
+            "linkedin_url": "https://www.linkedin.com/school/14013/",
+            "from_date": "Jan 2024",
+            "to_date": "Jan 2025",
+            "description": null
+          },
+          {
+            "institution_name": "University of Engineering & Management - Jaipur",
+            "degree": "Bachelor of Technology, computer science and engineering",
+            "linkedin_url": "https://www.linkedin.com/school/13603009/",
+            "from_date": "2017",
+            "to_date": "2021",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 68.0,
+        "title_score": 25.0,
+        "required_skills_score": 10.5,
+        "preferred_skills_score": 7.5,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [
+          "AWS",
+          "TensorFlow"
+        ],
+        "estimated_years_experience": 7.9,
+        "reasons": [
+          "Required skills: 3/10 (Python, SQL, Machine Learning)",
+          "Missing required: PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Preferred skills matched: AWS, TensorFlow",
+          "Experience: ~7.9 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/darshan1911",
+        "name": "Darshan Bhansali",
+        "headline": "Actively looking for Data Analyst roles | Data Scientist | Gen AI Engineer | SQL | PowerBi | Python",
+        "location": "Vadodara, Gujarat, India",
+        "about": "My name is Darshan Bhansali and I'm currently pursuing my B.Tech in Computer Science (AI) from G.H Raisoni University. I'm an enthusiastic and creative individual, always eager to learn new things. I have a keen interest in Artificial Intelligence, Machine Learning and Deep Learning. I believe in using technology to solve real-world problems. I'm a self-motivated individual, always looking for ways to improve my skills and knowledge. I'm also an avid learner and have completed various courses related to Artificial Intelligence, Machine Learning, and Deep Learning. My skills include Python, C++, Java, and other programming languages. I'm also proficient in various deep learning frameworks like TensorFlow, Keras, PyTorch and pandas. I'm an active member of several online communities, where I discuss and share information about Artificial Intelligence and Machine Learning, currently searching for internship.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/darshan1911/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "QA Analyst",
+            "institution_name": "Concentrix · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/23213/",
+            "from_date": "Dec 2025",
+            "to_date": "Present",
+            "duration": "1 yr 1 mo",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "AB Infotech Solutions",
+            "institution_name": "Internship · 6 mos",
+            "linkedin_url": "https://www.linkedin.com/company/95677195/",
+            "from_date": "Pune District, Maharashtra, India",
+            "to_date": "",
+            "duration": "Hybrid",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "AIML",
+            "institution_name": "Jan 2025 - Jun 2025 · 6 mos",
+            "linkedin_url": "https://www.linkedin.com/company/95677195/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Intern",
+            "institution_name": "Jan 2025 - Jun 2025 · 6 mos",
+            "linkedin_url": "https://www.linkedin.com/company/95677195/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Intern",
+            "institution_name": "Cloud Counselage Pvt. Ltd. · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/9446823/",
+            "from_date": "Jun 2024",
+            "to_date": "Aug 2024",
+            "duration": "3 mos",
+            "location": "Remote",
+            "description": null
+          },
+          {
+            "position_title": "Intern",
+            "institution_name": "COSMIC365.AI · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/100476725/",
+            "from_date": "Mar 2024",
+            "to_date": "Aug 2024",
+            "duration": "6 mos",
+            "location": "India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "GH Raisoni University",
+            "degree": "Bachelor of Technology - BTech, Artificial Intelligence",
+            "linkedin_url": "https://www.linkedin.com/school/13732845/",
+            "from_date": "Jan 2021",
+            "to_date": "Jul 2025",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 67.8,
+        "title_score": 25.0,
+        "required_skills_score": 14.0,
+        "preferred_skills_score": 3.8,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Machine Learning",
+          "PyTorch"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG"
+        ],
+        "matched_preferred_skills": [
+          "TensorFlow"
+        ],
+        "estimated_years_experience": 3.3,
+        "reasons": [
+          "Required skills: 4/10 (Python, SQL, Machine Learning, PyTorch)",
+          "Missing required: PostgreSQL, FastAPI, Docker, NLP, LLM, RAG",
+          "Preferred skills matched: TensorFlow",
+          "Experience: ~3.3 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/yaswanth-chowdary-duggina",
+        "name": "Yaswanth Chowdary Duggina",
+        "headline": "AI/ML Engineer | Patent Holder (GenAI/NLP) | Python, TensorFlow, PyTorch, LLMs | Building production ML systems",
+        "location": "Vadodara, Gujarat, India",
+        "about": "I'm an AI/ML Engineer and final-year B.Tech (AI & ML) student at Parul University, focused on building end-to-end AI systems that actually work in production — not just in notebooks.\nI hold a Government of India-published patent (No. 202621060930) for Chatnalyzer, an AI-based message classification system I designed and led development on, achieving 80% classification accuracy with full backend-to-frontend integration.\nMy flagship project, Bellwether, is a self-serve social media intelligence platform that ingests and analyzes live posts from Instagram, X, and YouTube — validated end-to-end on 4,112 real posts, with a Gemini-powered LLM reliability layer that auto-rejects unverifiable outputs, and covered by 360 backend and 44 frontend tests.\nI work across the full stack: Python, TensorFlow, PyTorch, Scikit-learn, and Gemini LLMs on the ML side; Flask, FastAPI, Node.js, React, and PostgreSQL/MongoDB on the backend/frontend side.\nI'm currently looking for AI/ML Engineer, AI Developer, or GenAI Engineer roles where I can bring this build-and-ship mindset to a team from day one.\nOpen to opportunities — feel free to connect or reach out.\n… more",
+        "email": null,
+        "phone": "202621060930",
+        "open_to_work": false,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/yaswanth-chowdary-duggina/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Machine Learning Intern",
+            "institution_name": "EdiGlobe · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/100683486/",
+            "from_date": "May 2025",
+            "to_date": "Jul 2025",
+            "duration": "3 mos",
+            "location": "Bengaluru, Karnataka, India · Remote",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Parul University",
+            "degree": "Bachelor of Technology, Computer Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/991322/",
+            "from_date": null,
+            "to_date": null,
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 66.3,
+        "title_score": 25.0,
+        "required_skills_score": 24.5,
+        "preferred_skills_score": 3.8,
+        "experience_score": 3.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "FastAPI",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "PyTorch"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "Docker",
+          "RAG"
+        ],
+        "matched_preferred_skills": [
+          "TensorFlow"
+        ],
+        "estimated_years_experience": 0.2,
+        "reasons": [
+          "Required skills: 7/10 (Python, PostgreSQL, FastAPI, Machine Learning, NLP, LLM, PyTorch)",
+          "Missing required: SQL, Docker, RAG",
+          "Preferred skills matched: TensorFlow",
+          "Experience: ~0.2 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/fiza-pathan-97847b301",
+        "name": "Fiza Pathan",
+        "headline": "Agentic Engineer - I | AI Engineer | Automation Anywhere A360 | Automation Engineer | Tech Enthusiast | AI/ML | Data Science | Python | SQL",
+        "location": "Vadodara, Gujarat, India",
+        "about": "🎉 Excited to share that I’m now a Certified AI Automation Engineer! I’m happy to announce that I’ve earned the AI Automation Engineer Certification from Automation Anywhere.\n🚀 Grateful to Automation Anywhere for the learning resources and certification, and to Lu Hunnicutt , Micah Smith, Aaron Gleason, Arjun S Meda and everyone who contributed to this learning journey. This is another step forward in my journey of learning, building, and growing in AI-powered automation. \n✨ One certification, many more things to learn! 🚀\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/fiza-pathan-97847b301/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "github.com (Personal) github.com",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Tecnoprism Pvt Ltd",
+            "institution_name": "1 yr",
+            "linkedin_url": "https://www.linkedin.com/company/78063889/",
+            "from_date": "Vadodara, Gujarat, India",
+            "to_date": "",
+            "duration": "On-site",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Agentic Engineer I",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/78063889/",
+            "from_date": "Jun 2026",
+            "to_date": "Present",
+            "duration": "7 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "RPA Developer Intern",
+            "institution_name": "Internship",
+            "linkedin_url": "https://www.linkedin.com/company/78063889/",
+            "from_date": "Jan 2026",
+            "to_date": "Jun 2026",
+            "duration": "6 mos",
+            "location": null,
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Navrachana University",
+            "degree": "Bachelor of Technology - BTech, Computer Science Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/7976863/",
+            "from_date": "Jul 2023",
+            "to_date": "Jun 2026",
+            "description": null
+          },
+          {
+            "institution_name": "The Maharaja Sayajirao University of Baroda (MSUB), Vadodara",
+            "degree": "Diploma, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/15126278/",
+            "from_date": "Jul 2020",
+            "to_date": "May 2023",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 60.5,
+        "title_score": 25.0,
+        "required_skills_score": 10.5,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 2.1,
+        "reasons": [
+          "Required skills: 3/10 (Python, SQL, Machine Learning)",
+          "Missing required: PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~2.1 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/chirag-parikh-823368121",
+        "name": "Chirag Parikh",
+        "headline": "Python AI Engineer at ADDS Legal AI",
+        "location": "Vadodara, Gujarat, India",
+        "about": "I am thrilled to share that I have been selected by INOSPIRE Infotech for an Internship + PPO Offer in Artificial Intelligence, Machine Learning & Data Science! 🤖📊\nAs a B.Tech CSE (CTIS) student at ITM Vocational University, Vadodara, this is a major step forward in my career. I want to express my deepest gratitude to Ankit Dudharejiya sir and the Training & Placement team for their unwavering support, training, and for bridging the gap between campus and career.\nLooking forward to learning, growing, and contributing to the tech ecosystem! 🚀\n#CareerMilestone #AI #MachineLearning #DataScience #Internship #PPO #ITMVU #Gratitude #TechCareer\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": false,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/chirag-parikh-823368121/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "github.com (Other) github.com",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Python AI Engineer",
+            "institution_name": "ADDS Legal AI",
+            "linkedin_url": "https://www.linkedin.com/company/112463059/",
+            "from_date": "Sep 2026",
+            "to_date": "Present",
+            "duration": "4 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Visiting Faculty",
+            "institution_name": "Parth Institute of Education · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/33707179/",
+            "from_date": "Apr 2021",
+            "to_date": "Mar 2024",
+            "duration": "3 yrs",
+            "location": "Vadodara, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Software Programmer",
+            "institution_name": "Deccansoft Software Services",
+            "linkedin_url": "https://www.linkedin.com/company/1200417/",
+            "from_date": "Mar 2014",
+            "to_date": "Feb 2015",
+            "duration": "1 yr",
+            "location": "Hyderabad, India",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "ITM VOCATIONAL UNIVERSITY, VADODARA",
+            "degree": "Bachelor of Technology, Computer Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/15114874/",
+            "from_date": null,
+            "to_date": null,
+            "description": null
+          },
+          {
+            "institution_name": "Parul Institute of Diploma Studies,Limda 639",
+            "degree": "Diploma in Engineering, Computer Engineering Technologies/Technicians",
+            "linkedin_url": "https://www.linkedin.com/school/15129446/",
+            "from_date": null,
+            "to_date": null,
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 57.0,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 4.3,
+        "reasons": [
+          "Required skills: 2/10 (Python, Machine Learning)",
+          "Missing required: SQL, PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~4.3 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/dhruv-motaval",
+        "name": "Dhruv Motaval",
+        "headline": "AI Engineer | Agentic AI (LangGraph) · RAG · FastAPI · LLM Applications · Python · Open to AI Engineer roles",
+        "location": "Vadodara, Gujarat, India",
+        "about": "I build AI systems that work in production: RAG pipelines, LLM-powered agents and the Python backends around them.\n\nWhat I've shipped:\n• An AI voice assistant for a client's restaurant calls (Twilio, Whisper, ElevenLabs, FastAPI), taken to production on Railway during my internship at iWebwala.\n• Agentic-RAG: cited document Q&A with hybrid BM25 + vector retrieval and reranking, reaching Recall@4 and MRR of 1.000 on a 32-question benchmark, traced with LangSmith.\n• NomadicOS: a local-first LangGraph runtime that turns goals into multi-step agent workflows, with action validation, permission checks and checkpoints that resume after a restart.\n• Expense Claims System: a FastAPI + PostgreSQL + Next.js app where Gemini extracts receipt fields, with role-based approvals and 72 automated tests.\n\nI'm also first author of \"Limits of AI in Software Development: Empirical Analysis of AI vs Human Engineers\" (ISJEM, Apr 2026).\n\nB.Tech in Artificial Intelligence, Parul University (2026). Based in Vadodara, open to AI Engineer, GenAI and Forward Deployed roles anywhere in India, and available immediately.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/dhruv-motaval/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "github.com (Other) github.com wa.me (Other) wa.me dhruv-motaval.netlify.app (Portfolio) dhruv-motaval.netlify.app",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Web Development Intern",
+            "institution_name": "I Web Wala · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/101350080/",
+            "from_date": "Jan 2026",
+            "to_date": "Mar 2026",
+            "duration": "3 mos",
+            "location": "Vadodara, Gujarat, India · Hybrid",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Parul University",
+            "degree": "Bachelor of Technology - BTech, Artificial Intelligence(AI)",
+            "linkedin_url": "https://www.linkedin.com/school/991322/",
+            "from_date": "Aug 2023",
+            "to_date": "Jun 2026",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 55.5,
+        "title_score": 25.0,
+        "required_skills_score": 17.5,
+        "preferred_skills_score": 0.0,
+        "experience_score": 3.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "PostgreSQL",
+          "FastAPI",
+          "LLM",
+          "RAG"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.2,
+        "reasons": [
+          "Required skills: 5/10 (Python, PostgreSQL, FastAPI, LLM, RAG)",
+          "Missing required: SQL, Docker, Machine Learning, NLP, PyTorch",
+          "Experience: ~0.2 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/rohit-pal-00b73026a",
+        "name": "Rohit pal",
+        "headline": "AI/ML Engineer Intern @ Metwaves Technologies | Generative AI | LLM Applications | RAG | Computer Vision | Model Fine-Tuning | Python.",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "I teach rocks how to think so humans don’t have to do repetitive tasks. (Okay, technically it’s GPUs, Python, and a whole lot of linear algebra, but you get the vibe.)\nAs an AI/ML Engineer, I spend my days turning messy, unstructured data into models that actually work in production—not just in a Jupyter notebook. Whether it’s fine-tuning LLMs, building RAG pipelines, or figuring out why the loss curve is doing that, I’m obsessed with shipping smart tech that solves real problems.\n\nWhat I’m actually good at:\n\nBuilding & Deploying: Taking models from \"it works on my machine\" to scalable cloud production.\nGenAI & LLMs: Prompt engineering, agentic workflows, and keeping hallucinations to a minimum.\nCore ML & Deep Learning: PyTorch, TensorFlow, Scikit-learn, and wrangling data until it makes sense.\n… more",
+        "email": "rohitpal22003@gmail.com",
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/rohit-pal-00b73026a/",
+            "label": null
+          },
+          {
+            "type": "email",
+            "value": "rohitpal22003@gmail.com",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "AI/ML Engineer Intern",
+            "institution_name": "Metwaves Technologies · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/89778329/",
+            "from_date": "Sep 2026",
+            "to_date": "Present",
+            "duration": "4 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Machine Learning Intern",
+            "institution_name": "Slash Mark IT Solutions (OPC) Pvt. Ltd · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/97200402/",
+            "from_date": "Dec 2024",
+            "to_date": "Feb 2025",
+            "duration": "3 mos",
+            "location": "Remote",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Parul University",
+            "degree": "Bachelor of Technology, Computer Science Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/991322/",
+            "from_date": "2021",
+            "to_date": "2025",
+            "description": null
+          },
+          {
+            "institution_name": "Aditya Birla Public School",
+            "degree": "12th Grade",
+            "linkedin_url": "https://www.linkedin.com/school/106878691/",
+            "from_date": "2020",
+            "to_date": "2021",
+            "description": null
+          },
+          {
+            "institution_name": "Aditya Birla Public School",
+            "degree": "High School Diploma",
+            "linkedin_url": "https://www.linkedin.com/school/106878691/",
+            "from_date": "2018",
+            "to_date": "2019",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 55.3,
+        "title_score": 25.0,
+        "required_skills_score": 17.5,
+        "preferred_skills_score": 3.8,
+        "experience_score": 9.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Python",
+          "Machine Learning",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP"
+        ],
+        "matched_preferred_skills": [
+          "TensorFlow"
+        ],
+        "estimated_years_experience": 0.6,
+        "reasons": [
+          "Required skills: 5/10 (Python, Machine Learning, LLM, RAG, PyTorch)",
+          "Missing required: SQL, PostgreSQL, FastAPI, Docker, NLP",
+          "Preferred skills matched: TensorFlow",
+          "Experience: ~0.6 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) differs target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 11,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/riya-marathe8",
+        "name": "Riya Marathe",
+        "headline": "Data Analyst & QA Engineer | Python · SQL · Machine Learning .| AI | Turning Dirty Data into Decisions",
+        "location": "Pune District, Maharashtra, India",
+        "about": "As an Associate QA Engineer at Numerator, I own the accuracy of consumer panel data that powers market research decisions for some of the world's largest brands. Bad data doesn't just slow down pipelines — it breaks trust. I've built the processes, validations, and root cause frameworks that stop bad data before it reaches stakeholders.\nOn the science side, I build. Regression models. Classification pipelines. Time series forecasts. End-to-end ML workflows using Python, Pandas, and scikit-learn — with evaluation metrics that actually mean something (RMSE, AUC, accuracy) because a model no one can measure is a model no one should deploy.\nI'm also actively developing skills in prompt engineering and LLM interaction design — bridging structured data thinking with generative AI.\nWhat I bring to your team:\n→ Data validation & quality frameworks (SQL, Excel, Python)\n→ Predictive modelling: churn, classification, regression, forecasting\n→ EDA, feature engineering, and preprocessing pipelines\n→ KPI monitoring and market research reporting\n→ Clear communication of data findings to non-technical stakeholders\nI don't just find problems in data. I build systems that prevent them.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/riya-marathe8/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Associate QA Engineer",
+            "institution_name": "Numerator · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/11781910/",
+            "from_date": "Nov 2025",
+            "to_date": "Present",
+            "duration": "1 yr 2 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Data Specialist",
+            "institution_name": "RWS Group · Freelance",
+            "linkedin_url": "https://www.linkedin.com/company/12582389/",
+            "from_date": "Aug 2025",
+            "to_date": "Sep 2025",
+            "duration": "2 mos",
+            "location": "Remote",
+            "description": null
+          },
+          {
+            "position_title": "Internship Trainee",
+            "institution_name": "YBI Foundation · Apprenticeship",
+            "linkedin_url": "https://www.linkedin.com/company/80344606/",
+            "from_date": "Feb 2024",
+            "to_date": "Apr 2024",
+            "duration": "3 mos",
+            "location": "India · Remote",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Parul University, Vadodara",
+            "degree": "Bachelor of Computer Applications",
+            "linkedin_url": "https://www.linkedin.com/school/7807679/",
+            "from_date": "Jul 2024",
+            "to_date": "May 2027",
+            "description": null
+          },
+          {
+            "institution_name": "Bharati Vidyapeeth University College Of Engineering, Pune",
+            "degree": "Master of Business Administration - MBA, IT Mangement & Business Analysis",
+            "linkedin_url": "https://www.linkedin.com/school/15139557/",
+            "from_date": "Jun 2026",
+            "to_date": "Mar 2028",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 54.0,
+        "title_score": 25.0,
+        "required_skills_score": 14.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Machine Learning",
+          "LLM"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 1.6,
+        "reasons": [
+          "Required skills: 4/10 (Python, SQL, Machine Learning, LLM)",
+          "Missing required: PostgreSQL, FastAPI, Docker, NLP, RAG, PyTorch",
+          "Experience: ~1.6 yrs (target: 1.0+ yrs)",
+          "Location (Pune District, Maharashtra, India) differs target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 12,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/asvin-nigam",
+        "name": "Asvin Nigam",
+        "headline": "Data & AI Engineer @Anblicks | AWS Certified Data Engineer Associate | Databricks Certified Data Engineer Professional | Python • SQL • Cloud • GenAI",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "I’m a B.Tech graduate in Information Technology from IIIT Vadodara, currently working as a Data & AI Engineer at Anblicks.\n\nMy professional journey has taken me from application development toward data engineering, AI, and building practical technology solutions. Through internships at Tene Agricultural Solutions, DigiSure Technologies, and Anblicks, I gained experience in software development, APIs, databases, and working with different technologies.\n\nI currently hold the AWS Certified Data Engineer - Associate and Databricks Certified Data Engineer Professional certifications, reflecting my focus on modern data engineering and cloud technologies.\n\nAt Anblicks, I’m focused on expanding my experience across data platforms, cloud, analytics, and GenAI, with an interest in understanding how data and AI systems are designed and implemented in real-world environments.\n\nSome of my earlier projects include Quiz Whizz, a real-time quiz platform, Chatify, a cross-platform communication application, and a VR-based project developed using Unity, Blender, and Meta Quest integration. These experiences helped strengthen my understanding of application development, debugging, and system integration.\n\nBeyond technology, I enjoy problem-solving, analytical thinking, and understanding financial markets. In 2021, I qualified the IPMAT written examination for IIM Indore and received an invitation for the Personal Interview round, among 860 candidates shortlisted from 20,963 eligible applicants. I was also selected as a finalist in MY Bharat Budget Quest 2026, representing Gujarat at the national-level finals from over 12 lakh participants.\n\nI’m continuously learning and looking to build technically sound solutions that solve practical problems.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/asvin-nigam/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Anblicks",
+            "institution_name": "8 mos",
+            "linkedin_url": "https://www.linkedin.com/company/72825/",
+            "from_date": "Ahmedabad, Gujarat, India",
+            "to_date": "",
+            "duration": "On-site",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Engineer I - Data Engg & AI",
+            "institution_name": "Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/72825/",
+            "from_date": "Aug 2026",
+            "to_date": "Present",
+            "duration": "5 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Data Engineering Intern",
+            "institution_name": "Internship",
+            "linkedin_url": "https://www.linkedin.com/company/72825/",
+            "from_date": "Jun 2026",
+            "to_date": "Aug 2026",
+            "duration": "3 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer Intern",
+            "institution_name": "Internship",
+            "linkedin_url": "https://www.linkedin.com/company/72825/",
+            "from_date": "May 2026",
+            "to_date": "Jun 2026",
+            "duration": "2 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Software Developer Intern",
+            "institution_name": "Digisure Technologies Private Limited · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/86319287/",
+            "from_date": "Jan 2026",
+            "to_date": "May 2026",
+            "duration": "5 mos",
+            "location": "Remote",
+            "description": null
+          },
+          {
+            "position_title": "Software Developer Intern",
+            "institution_name": "Tene A g r i c u l t u r a l S o l u t i o n s P v t . L t d . · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/10160628/",
+            "from_date": "Mar 2025",
+            "to_date": "Sep 2025",
+            "duration": "7 mos",
+            "location": "Bengaluru, Karnataka, India · Remote",
+            "description": null
+          },
+          {
+            "position_title": "Technical Team Member",
+            "institution_name": "Microsoft Learn Student Ambassador IIITV Chapter",
+            "linkedin_url": "https://www.linkedin.com/company/104451507/",
+            "from_date": "Sep 2024",
+            "to_date": "Sep 2025",
+            "duration": "1 yr 1 mo",
+            "location": "On-site",
+            "description": null
+          },
+          {
+            "position_title": "Secretary",
+            "institution_name": "Ek Bharat Shreshtha Bharat (EBSB) Club · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/80819640/",
+            "from_date": "Aug 2024",
+            "to_date": "Jul 2025",
+            "duration": "1 yr",
+            "location": "Gandhinagar, Gujarat, India · Hybrid",
+            "description": null
+          },
+          {
+            "position_title": "Campus Ambassador",
+            "institution_name": "GoodGameNation · Apprenticeship",
+            "linkedin_url": "https://www.linkedin.com/company/67932971/",
+            "from_date": "Aug 2023",
+            "to_date": "Jan 2024",
+            "duration": "6 mos",
+            "location": "Gandhinagar, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Marketing Intern",
+            "institution_name": "Pregrad · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/74298897/",
+            "from_date": "May 2023",
+            "to_date": "Jun 2023",
+            "duration": "2 mos",
+            "location": "India · Remote",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Indian Institute of Information Technology Vadodara",
+            "degree": "Bachelor of Technology - BTech, Information Technology",
+            "linkedin_url": "https://www.linkedin.com/school/13425271/",
+            "from_date": "Jan 2022",
+            "to_date": "May 2026",
+            "description": null
+          },
+          {
+            "institution_name": "The New Tulip International School",
+            "degree": "Higher Secondary - 12th",
+            "linkedin_url": "https://www.linkedin.com/school/100073514/",
+            "from_date": "Mar 2020",
+            "to_date": "Mar 2021",
+            "description": null
+          },
+          {
+            "institution_name": "Delhi Public School - Bopal, Ahmedabad",
+            "degree": null,
+            "linkedin_url": "https://www.linkedin.com/school/33316017/",
+            "from_date": "Jul 2012",
+            "to_date": "Mar 2015",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 50.8,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 3.8,
+        "experience_score": 15.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [
+          "AWS"
+        ],
+        "estimated_years_experience": 5.2,
+        "reasons": [
+          "Required skills: 2/10 (Python, SQL)",
+          "Missing required: PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Preferred skills matched: AWS",
+          "Experience: ~5.2 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) differs target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 13,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/rathqd",
+        "name": "Dharmraj Rathod",
+        "headline": "AI Engineer @ Accenture | Python | FastAPI | PySpark | Azure | Databricks | SQL | Airflow",
+        "location": "Bengaluru, Karnataka, India",
+        "about": "“yes”",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/rathqd/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Senior Analyst",
+            "institution_name": "Accenture · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/1033/",
+            "from_date": "Mar 2026",
+            "to_date": "Present",
+            "duration": "10 mos",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Infosys",
+            "institution_name": "Full-time · 3 yrs 9 mos",
+            "linkedin_url": "https://www.linkedin.com/company/1283/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Digital Specialist Engineer - L1",
+            "institution_name": "Apr 2025 - Mar 2026 · 1 yr",
+            "linkedin_url": "https://www.linkedin.com/company/1283/",
+            "from_date": "Pune District, Maharashtra, India",
+            "to_date": "",
+            "duration": "Hybrid",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Digital Specialist Engineer",
+            "institution_name": "Jul 2022 - Jun 2025 · 3 yrs",
+            "linkedin_url": "https://www.linkedin.com/company/1283/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Indian Institute of Information Technology Vadodara",
+            "degree": "Master of Technology - MTech, CSE",
+            "linkedin_url": "https://www.linkedin.com/school/13425271/",
+            "from_date": "2020",
+            "to_date": "2022",
+            "description": null
+          },
+          {
+            "institution_name": "Government Engineering College (GEC) Bhavnagar",
+            "degree": "Bachelor of Engineering - BE, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/15112892/",
+            "from_date": "2016",
+            "to_date": "2020",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 50.5,
+        "title_score": 25.0,
+        "required_skills_score": 10.5,
+        "preferred_skills_score": 0.0,
+        "experience_score": 15.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "FastAPI"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 4.8,
+        "reasons": [
+          "Required skills: 3/10 (Python, SQL, FastAPI)",
+          "Missing required: PostgreSQL, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~4.8 yrs (target: 1.0+ yrs)",
+          "Location (Bengaluru, Karnataka, India) differs target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 14,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/jhanvi-modani-848419307",
+        "name": "Jhanvi Modani",
+        "headline": "AI Engineer | JAVA | Data analyst | SQL|  intern at Prodigy InfoTech|Python|HTML",
+        "location": "Vadodara, Gujarat, India",
+        "about": "Not every learning comes from classrooms—some come from hands-on experiences that change how you think.\n\nI recently completed a Hands-on Technical Workshop on Artificial Intelligence, Machine Learning, and Generative AI, and it truly gave me a fresh perspective on the field.\n\nInstead of just focusing on theory, this experience helped me understand how AI can actually be used to solve real-world problems and create meaningful impact.\n\nFrom exploring core concepts to seeing practical applications, it was a valuable step forward in my journey toward becoming an AI professional.\n\nLooking forward to turning this knowledge into real projects and continuous growth. 🚀\n\n#ArtificialIntelligence #MachineLearning #GenerativeAI #LearningByDoing #AIJourney \n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/jhanvi-modani-848419307/",
+            "label": null
+          }
+        ],
+        "experiences": [],
+        "educations": [
+          {
+            "institution_name": "Parul University",
+            "degree": "Bachelor of Technology - BTech, Artificial Intelligence",
+            "linkedin_url": "https://www.linkedin.com/school/991322/",
+            "from_date": "Aug 2023",
+            "to_date": "Jun 2027",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 45.5,
+        "title_score": 25.0,
+        "required_skills_score": 10.5,
+        "preferred_skills_score": 0.0,
+        "experience_score": 0.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.0,
+        "reasons": [
+          "Required skills: 3/10 (Python, SQL, Machine Learning)",
+          "Missing required: PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.0 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 15,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/jayesh-cheedella-579285295",
+        "name": "Jayesh Cheedella",
+        "headline": "AI/ML Engineer in Progress | Python | SQL | Machine Learning | Problem Solver | B.Tech CSE (AI)",
+        "location": "Vadodara, Gujarat, India",
+        "about": "I am a B.Tech Computer Science Engineering (Artificial Intelligence) student passionate about building intelligent and scalable software solutions using Python, Machine Learning, and SQL.\n \nMy interests lie in Artificial Intelligence, Machine Learning, Data Science, and Software Development. I enjoy solving real-world problems through technology and continuously improving my technical skills through projects, coursework, and hands-on learning.\n \nCurrently, I am focusing on:\n • Python Programming\n • Data Structures & Algorithms\n • Machine Learning & AI\n • SQL & Database Management\n • Software Development Best Practices\n \nI have worked on academic and personal projects that strengthened my problem-solving, analytical thinking, and development skills. My goal is to start my career as an AI/ML Engineer or Python Developer and contribute to innovative technology solutions while continuously learning and growing.\n \nI am actively seeking internship and entry-level opportunities where I can apply my skills, gain industry experience, and collaborate with talented professionals.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/jayesh-cheedella-579285295/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "profile-designer--prasadjayesh495.replit.app (Portfolio) profile-designer--prasadjayesh495.replit.app",
+            "label": null
+          },
+          {
+            "type": "birthday",
+            "value": "May 27",
+            "label": null
+          }
+        ],
+        "experiences": [],
+        "educations": [
+          {
+            "institution_name": "Parul University",
+            "degree": null,
+            "linkedin_url": "https://www.linkedin.com/school/991322/",
+            "from_date": "Bachelor of Technology",
+            "to_date": "BTech, Computer Software Engineering",
+            "description": null
+          },
+          {
+            "institution_name": "Parul University",
+            "degree": null,
+            "linkedin_url": "https://www.linkedin.com/school/991322/",
+            "from_date": "Bachelor of Technology",
+            "to_date": "BTech, Computer Science and engineering",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 45.5,
+        "title_score": 25.0,
+        "required_skills_score": 10.5,
+        "preferred_skills_score": 0.0,
+        "experience_score": 0.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.0,
+        "reasons": [
+          "Required skills: 3/10 (Python, SQL, Machine Learning)",
+          "Missing required: PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.0 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/darshit-patel-b5988833a",
+        "name": "Darshit Patel",
+        "headline": "Data Scientist / ML Engineer | Machine Learning | Deep Learning | Computer Vision | Python | SQL | PyTorch | YOLO",
+        "location": "Ahmedabad, Gujarat, India",
+        "about": "Data Scientist | Machine Learning | Deep Learning | Computer Vision\n \nI am a Data Scientist with 6 years of professional experience combined with an MSc in Data Science (Deep Learning specialization) and hands-on experience developing machine learning and deep learning solutions.\n \nMy technical experience includes Python, SQL, Pandas, NumPy, Scikit-learn, PyTorch, TensorFlow, OpenCV and YOLO, with a particular interest in Computer Vision, Deep Learning and applied AI.\n \nMy recent work includes an end-to-end hierarchical computer vision system combining YOLO object detection, ROI extraction, Swin Transformer fine-grained classification, ByteTrack multi-object tracking and hierarchical counting.\n \nI also bring prior professional experience in investment operations, market analysis, reporting, data validation and software/web projects, giving me a combination of business understanding and technical data science skills.\n \nCurrently seeking opportunities as a Data Scientist, Machine Learning Engineer or Computer Vision Engineer.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/darshit-patel-b5988833a/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Market Executive",
+            "institution_name": "InvestMentor Securities Limited",
+            "linkedin_url": "https://www.linkedin.com/company/2899959/",
+            "from_date": null,
+            "to_date": null,
+            "duration": null,
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Business Data Analyst",
+            "institution_name": "Repute Coder · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/14652039/",
+            "from_date": "Oct 2020",
+            "to_date": "Dec 2023",
+            "duration": "3 yrs 3 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Investment Operations & Market Analysis Executive",
+            "institution_name": "InvestMentor Securities Limited · Full-time",
+            "linkedin_url": "https://www.linkedin.com/company/2899959/",
+            "from_date": "Aug 2017",
+            "to_date": "Sep 2020",
+            "duration": "3 yrs 2 mos",
+            "location": "Ahmedabad, Gujarat, India · On-site",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Liverpool John Moores University",
+            "degree": "Master of Science — Data Science, Deep Learning",
+            "linkedin_url": "https://www.linkedin.com/school/12754/",
+            "from_date": "May 2025",
+            "to_date": "Jul 2026",
+            "description": null
+          },
+          {
+            "institution_name": "International Institute of Information Technology Bangalore",
+            "degree": "PG Diploma — Data Science, Deep Learning",
+            "linkedin_url": "https://www.linkedin.com/school/800493/",
+            "from_date": "May 2024",
+            "to_date": "May 2025",
+            "description": null
+          },
+          {
+            "institution_name": "Monad University",
+            "degree": "Bachelor of Business Administration, Business Administration and Management, General",
+            "linkedin_url": "https://www.linkedin.com/school/11469954/",
+            "from_date": "May 2014",
+            "to_date": "May 2014",
+            "description": null
+          },
+          {
+            "institution_name": "Ganpat University",
+            "degree": "Diploma, Electronics and Communication, Electrical, Electronics and Communications Engineering",
+            "linkedin_url": "https://www.linkedin.com/school/15251460/",
+            "from_date": "Jun 2026",
+            "to_date": "Jun 2026",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 45.3,
+        "title_score": 12.5,
+        "required_skills_score": 14.0,
+        "preferred_skills_score": 3.8,
+        "experience_score": 15.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL",
+          "Machine Learning",
+          "PyTorch"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG"
+        ],
+        "matched_preferred_skills": [
+          "TensorFlow"
+        ],
+        "estimated_years_experience": 6.4,
+        "reasons": [
+          "Required skills: 4/10 (Python, SQL, Machine Learning, PyTorch)",
+          "Missing required: PostgreSQL, FastAPI, Docker, NLP, LLM, RAG",
+          "Preferred skills matched: TensorFlow",
+          "Experience: ~6.4 yrs (target: 1.0+ yrs)",
+          "Location (Ahmedabad, Gujarat, India) differs target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 17,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/drashti-gevariya-03b18534b",
+        "name": "Drashti gevariya",
+        "headline": "Software Developer | Python Developer | AI Engineer | Machine Learning | Building AI-Powered Applications",
+        "location": "Rajkot, Gujarat, India",
+        "about": "“Interested”",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/drashti-gevariya-03b18534b/",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "AI/ML Engineer Intern",
+            "institution_name": "TEJASKP AI SOFTWARE · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/107048046/",
+            "from_date": "Jan 2026",
+            "to_date": "Jun 2026",
+            "duration": "6 mos",
+            "location": "Vadodara, Gujarat, India · On-site",
+            "description": null
+          },
+          {
+            "position_title": "Software Engineer Intern",
+            "institution_name": "Tankar Solutions Private Limited · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/74501011/",
+            "from_date": "Oct 2025",
+            "to_date": "Jan 2026",
+            "duration": "4 mos",
+            "location": "Ahmedabad, Gujarat, India · Hybrid",
+            "description": null
+          }
+        ],
+        "educations": []
+      },
+      "score": {
+        "total_score": 44.0,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 12.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.8,
+        "reasons": [
+          "Required skills: 2/10 (Python, Machine Learning)",
+          "Missing required: SQL, PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.8 yrs (target: 1.0+ yrs)",
+          "Location (Rajkot, Gujarat, India) differs target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 18,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/pavan-naren",
+        "name": "Pavan Naren",
+        "headline": "Technical Support Engineer | Python · SQL · React . B. Tech CSE (AI & Data Science)| Multilingual (English, Telugu, Hindi) Helping Users Resolve Issues Fast",
+        "location": "Vadodara, Gujarat, India",
+        "about": "Final-year B.Tech Computer Science (AI) student at Parul University (2026 batch), actively seeking job opportunities in the tech industry.\n\nI have knowledge of Python, DSA, Data Science, SDLC and React, along with strong communication, teamwork, and time-management skills. I’m multilingual and adaptable to fast-paced environments.\n\nLooking for graduate / entry-level roles where I can learn, contribute, and build a strong career foundation.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/pavan-naren/",
+            "label": null
+          }
+        ],
+        "experiences": [],
+        "educations": [
+          {
+            "institution_name": "Parul University",
+            "degree": "Bachelor of Technology - BTech, Computer Science",
+            "linkedin_url": "https://www.linkedin.com/school/991322/",
+            "from_date": "Sep 2022",
+            "to_date": "Apr 2026",
+            "description": null
+          },
+          {
+            "institution_name": "Narayana Junior College - India",
+            "degree": "12th, Maths,Physics,Chemistry",
+            "linkedin_url": "https://www.linkedin.com/school/7812893/",
+            "from_date": "Jun 2020",
+            "to_date": "Apr 2022",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 42.0,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 0.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.0,
+        "reasons": [
+          "Required skills: 2/10 (Python, SQL)",
+          "Missing required: PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.0 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 19,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/praful-tripathi-1a4a07383",
+        "name": "Praful Tripathi",
+        "headline": "B.Tech CSE (AI & Data Science) Student | Aspiring Software Engineer | Python • Java • C++ • SQL | Problem Solver | Open to Internships",
+        "location": "Vadodara, Gujarat, India",
+        "about": "I am a second-year B.Tech student specializing in Computer Science Engineering with Artificial Intelligence and Data Science. I enjoy solving problems, learning new technologies, and continuously improving my programming skills.\nMy interests include software development, artificial intelligence, data science, and problem-solving. I have experience with Python, C, C++, Java, and SQL, and I am constantly exploring new programming languages and technologies to strengthen my technical foundation.\nI believe in continuous learning and enjoy taking on challenges that help me grow both personally and professionally. My goal is to build impactful software solutions while gaining industry experience through internships and real-world projects.\nI am currently looking for opportunities to connect with professionals, collaborate on projects, and expand my knowledge in the technology industry.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/praful-tripathi-1a4a07383/",
+            "label": null
+          }
+        ],
+        "experiences": [],
+        "educations": []
+      },
+      "score": {
+        "total_score": 42.0,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 0.0,
+        "location_score": 10.0,
+        "matched_required_skills": [
+          "Python",
+          "SQL"
+        ],
+        "missing_required_skills": [
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Machine Learning",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.0,
+        "reasons": [
+          "Required skills: 2/10 (Python, SQL)",
+          "Missing required: PostgreSQL, FastAPI, Docker, Machine Learning, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.0 yrs (target: 1.0+ yrs)",
+          "Location (Vadodara, Gujarat, India) matches target 'Vadodara'"
+        ]
+      }
+    },
+    {
+      "rank": 20,
+      "profile": {
+        "linkedin_url": "https://www.linkedin.com/in/kirti-gautam-dev",
+        "name": "Kirti Gautam",
+        "headline": "MCA @ IIIT Vadodara ICD | Full Stack Developer (MERN) | AI/ML Engineer | Python | Data Analytics | Open to Internships",
+        "location": "Secunderābād, Telangana, India",
+        "about": "MCA student at IIIT Vadodara ICD with a strong interest in Full Stack Development, Artificial Intelligence, and Machine Learning. Skilled in Python, JavaScript, React.js, Node.js, MongoDB, and Data Analytics.\nI enjoy building real-world projects, including AI-powered applications, web platforms, and data-driven solutions. Actively improving my problem-solving skills through Data Structures & Algorithms and LeetCode.\nOpen to internships, collaborations, and opportunities in Software Development, AI/ML, and Data Analytics.\n… more",
+        "email": null,
+        "phone": null,
+        "open_to_work": true,
+        "skills": [],
+        "contacts": [
+          {
+            "type": "linkedin",
+            "value": "https://www.linkedin.com/in/kirti-gautam-dev/",
+            "label": null
+          },
+          {
+            "type": "website",
+            "value": "leetcode.com (Portfolio) leetcode.com github.com (Portfolio) github.com",
+            "label": null
+          }
+        ],
+        "experiences": [
+          {
+            "position_title": "Web Development Intern",
+            "institution_name": "CodeAlpha · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/88392639/",
+            "from_date": "Nov 2023",
+            "to_date": "",
+            "duration": "1 mo",
+            "location": null,
+            "description": null
+          },
+          {
+            "position_title": "Artificial Intelligence & Machine Learning Intern",
+            "institution_name": "Ethical Edufabrica Pvt. Ltd® · Internship",
+            "linkedin_url": "https://www.linkedin.com/company/14513963/",
+            "from_date": "Jun 2023",
+            "to_date": "Jul 2023",
+            "duration": "2 mos",
+            "location": "Remote",
+            "description": null
+          }
+        ],
+        "educations": [
+          {
+            "institution_name": "Indian Institute of Information Technology Vadodara",
+            "degree": "Master of Computer Applications",
+            "linkedin_url": "https://www.linkedin.com/school/13425271/",
+            "from_date": "Aug 2025",
+            "to_date": "Jun 2028",
+            "description": null
+          },
+          {
+            "institution_name": "Bhavans College",
+            "degree": "Bachelor of Science, PHYSICAL SCIENCES",
+            "linkedin_url": "https://www.linkedin.com/school/15251419/",
+            "from_date": "Aug 2021",
+            "to_date": "Jul 2024",
+            "description": null
+          },
+          {
+            "institution_name": "Kendriya Vidyalaya (KV)",
+            "degree": "12th",
+            "linkedin_url": "https://www.linkedin.com/school/15108724/",
+            "from_date": "Apr 2020",
+            "to_date": "Jul 2021",
+            "description": null
+          },
+          {
+            "institution_name": "Kendriya Vidyalaya (KV)",
+            "degree": "10th",
+            "linkedin_url": "https://www.linkedin.com/school/15108724/",
+            "from_date": "Apr 2017",
+            "to_date": "May 2018",
+            "description": null
+          }
+        ]
+      },
+      "score": {
+        "total_score": 35.0,
+        "title_score": 25.0,
+        "required_skills_score": 7.0,
+        "preferred_skills_score": 0.0,
+        "experience_score": 3.0,
+        "location_score": 0.0,
+        "matched_required_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "missing_required_skills": [
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "NLP",
+          "LLM",
+          "RAG",
+          "PyTorch"
+        ],
+        "matched_preferred_skills": [],
+        "estimated_years_experience": 0.2,
+        "reasons": [
+          "Required skills: 2/10 (Python, Machine Learning)",
+          "Missing required: SQL, PostgreSQL, FastAPI, Docker, NLP, LLM, RAG, PyTorch",
+          "Experience: ~0.2 yrs (target: 1.0+ yrs)",
+          "Location (Secunderābād, Telangana, India) differs target 'Vadodara'"
+        ]
+      }
+    }
+  ]
+}
